@@ -6,7 +6,7 @@ It is one Next.js application with four parts: the public marketplace, a buyer p
 
 ## Run it locally
 
-You need Node 22 or newer and PostgreSQL 16 or newer.
+You need Node 22 and PostgreSQL 16 or newer.
 
 ```bash
 npm install

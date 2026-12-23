@@ -4,7 +4,7 @@
 
 | Service | Needed for | Setting |
 | --- | --- | --- |
-| PostgreSQL 16+ (Neon, Supabase or other) near Mumbai | Everything | `DATABASE_URL` (pooled), `DIRECT_DATABASE_URL` (direct, for migrations) |
+| PostgreSQL 16+ (Neon, Supabase or other) close to your users | Everything | `DATABASE_URL` (pooled), `DIRECT_DATABASE_URL` (direct, for migrations; Neon's `DATABASE_URL_UNPOOLED` also works) |
 | Vercel Blob store with public access | Photos and videos | `BLOB_READ_WRITE_TOKEN` (added when you connect the store) |
 | Resend, with a verified domain | Confirmation, reset and order emails | `RESEND_API_KEY`, `EMAIL_FROM` |
 | Razorpay with Route, or Cashfree with Easy Split | Online payment (optional) | see step 4 |
@@ -13,10 +13,12 @@
 
 ## 2. Project
 
-1. Import the repository in Vercel. `vercel.json` sets the build, the Mumbai region and the daily jobs.
+1. Import the repository in Vercel. `vercel.json` sets the build, the region and the daily jobs. The region is Singapore (`sin1`), to sit next to a Neon database there. If your database is in Mumbai, use `bom1`.
 2. Add the settings from `.env.example`. Generate separate values for `AUTH_SECRET` and `CRON_SECRET`. Set `APP_URL` to the public address.
 3. Give Preview deployments their own database and test keys. Never give them production secrets.
 4. Deploy. A production build checks the settings, applies migrations, adds categories and draft policies, and then builds. It stops with a list if a required setting is missing.
+
+For a trial site without email, set `DEPLOY_WITHOUT_EMAIL=1`. New members then cannot confirm their address, so they can look around but not buy or sell. Remove it once Resend is set up.
 
 ## 3. First administrator
 
