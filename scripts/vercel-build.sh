@@ -6,5 +6,7 @@ if [ "$VERCEL_ENV" = "production" ]; then
   npm run env:check
   npm run db:deploy
   npm run db:seed
+  # A trial site can show sample listings: set SAMPLE_LISTINGS to add or remove.
+  if [ -n "$SAMPLE_LISTINGS" ]; then npm run db:samples -- "$SAMPLE_LISTINGS"; fi
 fi
 npm run build

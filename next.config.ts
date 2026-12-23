@@ -6,7 +6,7 @@ const config: NextConfig = {
   experimental: { agentUpgrade: false },
   serverExternalPackages: ["sharp", "pg"],
   images: {
-    localPatterns: [{ pathname: "/api/v1/media/files/**" }],
+    localPatterns: [{ pathname: "/api/v1/media/files/**" }, { pathname: "/samples/**" }],
     remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 86_400,
