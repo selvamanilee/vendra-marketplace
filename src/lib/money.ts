@@ -13,9 +13,15 @@ export function formatMoney(minor: number, currency: string = market.currency): 
   }).format(minor / 100);
 }
 
-/** ₹1.2L / ₹3.4Cr style, for charts and tiles. */
+/**
+ * ₹1.2L or ₹3.4Cr, for charts. Written out because Node and browsers ship different
+ * abbreviations for en-IN, which would make the server's markup differ from the client's.
+ */
 export function formatMoneyCompact(minor: number, currency: string = market.currency): string {
-  return new Intl.NumberFormat(market.locale, { style: "currency", currency, notation: "compact", maximumFractionDigits: 1 }).format(minor / 100);
+  const major = minor / 100;
+  if (currency !== "INR") return new Intl.NumberFormat("en-US", { style: "currency", currency, notation: "compact", maximumFractionDigits: 1 }).format(major);
+  const [size, unit] = major >= 1e7 ? [1e7, "Cr"] : major >= 1e5 ? [1e5, "L"] : major >= 1e3 ? [1e3, "K"] : [1, ""];
+  return `₹${Math.round((major / size) * 10) / 10}${unit}`;
 }
 
 export const toMinor = (major: number) => Math.round(major * 100);

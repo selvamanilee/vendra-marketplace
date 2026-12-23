@@ -34,8 +34,8 @@ export function HeaderActions({ user }: { user: NavUser }) {
   return (
     <>
       <Link href="/buyer/wishlist" aria-label="Saved items" className={cn(icon, "max-lg:hidden")}><Heart aria-hidden className="size-5" /></Link>
-      <Link href={user.messagesHref} aria-label="Messages" className={cn(icon, "max-md:hidden")}><MessageCircle aria-hidden className="size-5" /><Count n={user.unread.messages} label="Unread" /></Link>
-      <Link href="/account/notifications" aria-label="Notifications" className={icon}><Bell aria-hidden className="size-5" /><Count n={user.unread.notifications} label="Unread" /></Link>
+      <Link href={user.messagesHref} className={cn(icon, "max-md:hidden")}><MessageCircle aria-hidden className="size-5" /><span className="sr-only">Messages</span><Count n={user.unread.messages} label="Unread" /></Link>
+      <Link href="/account/notifications" className={icon}><Bell aria-hidden className="size-5" /><span className="sr-only">Notifications</span><Count n={user.unread.notifications} label="Unread" /></Link>
       <details ref={menu} className="relative">
         <summary className="flex min-h-11 list-none items-center gap-1 rounded-lg px-2 font-medium hover:bg-sunken [&::-webkit-details-marker]:hidden"><User aria-hidden className="size-5 sm:hidden" /><span className="max-w-28 truncate max-sm:sr-only">{user.name.split(" ")[0]}</span><ChevronDown aria-hidden className="size-4 text-muted" /></summary>
         <motion.nav aria-label="Account" initial={{ opacity: 0, y: -6 }} whileInView={{ opacity: 1, y: 0 }} transition={{ duration: 0.15 }} className="absolute right-0 z-40 mt-2 w-60 rounded-xl border border-line bg-surface p-1.5 shadow-xl">
@@ -71,8 +71,14 @@ export function MobileTabs({ user }: { user: NavUser | null }) {
 export function PortalNav({ items, label }: { label: string; items: { href: string; label: string; count?: number }[] }) {
   const path = usePathname();
   const active = [...items].sort((a, b) => b.href.length - a.href.length).find((i) => path === i.href || path.startsWith(`${i.href}/`))?.href;
+  const bar = useRef<HTMLElement>(null);
+  useEffect(() => {
+    // On phones the menu scrolls sideways; bring the current page's tab into view without moving the page.
+    const [nav, tab] = [bar.current, bar.current?.querySelector<HTMLElement>("[aria-current]")];
+    if (nav && tab) nav.scrollLeft = tab.offsetLeft - (nav.clientWidth - tab.offsetWidth) / 2;
+  }, [active]);
   return (
-    <nav aria-label={label} className="-mx-4 flex gap-1 overflow-x-auto px-4 py-1 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0">
+    <nav ref={bar} aria-label={label} className="relative -mx-4 flex gap-1 overflow-x-auto px-4 py-1 lg:mx-0 lg:flex-col lg:overflow-visible lg:px-0">
       {items.map((i) => {
         const on = i.href === active;
         return (

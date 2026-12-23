@@ -24,6 +24,10 @@ export function proxy(request: NextRequest) {
   ].join("; ");
   const headers = new Headers(request.headers);
   headers.set("x-nonce", nonce);
+  // Lets a layout's guard send people back to the exact page after they sign in. Always overwritten, so never client-supplied.
+  const search = new URLSearchParams(request.nextUrl.search);
+  search.delete("_rsc");
+  headers.set("x-path", request.nextUrl.pathname + (search.size ? `?${search}` : ""));
   headers.set("content-security-policy", csp);
   const response = NextResponse.next({ request: { headers } });
   response.headers.set("Content-Security-Policy", csp);

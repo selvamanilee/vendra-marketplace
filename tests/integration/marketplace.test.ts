@@ -2,6 +2,7 @@ import { afterAll, beforeEach, describe, expect, it } from "vitest";
 import { db } from "@/lib/db";
 import { consume } from "@/lib/rate-limit";
 import type { Actor } from "@/modules/identity/domain";
+import { setUserStatus } from "@/modules/identity/service";
 import { createListingSchema, searchSchema } from "@/modules/listings/schemas";
 import { actOnListing, createListing, getListingPage, moderateListing, recordView, searchListings, updateListing } from "@/modules/listings/service";
 import { uploadMedia } from "@/modules/media/service";
@@ -50,6 +51,26 @@ describe("listing lifecycle", () => {
     expect((await updateListing(seller, id, { ...clean, price: 3_000_000 })).status).toBe("ACTIVE");
     expect((await updateListing(seller, id, { ...clean, description: "First copy, works like the original phone does." })).status).toBe("PENDING_REVIEW");
     expect((await db.listing.findUniqueOrThrow({ where: { id } })).moderationFlags).toEqual(["keyword:first copy"]);
+  });
+
+  it.each(["PAUSED", "EXPIRED"] as const)("does not let changed content skip review while a listing is %s", async (hidden) => {
+    const original = await draft();
+    const { id } = await createListing(seller, original);
+    await moderateListing(admin, id, { decision: "APPROVED", reason: null });
+    await db.listing.update({ where: { id }, data: { status: hidden, ...(hidden === "EXPIRED" && { expiresAt: new Date(0) }) } });
+    // A price change alone keeps the approval.
+    expect((await updateListing(seller, id, { ...original, price: 3_000_000 })).status).toBe(hidden);
+    expect((await updateListing(seller, id, { ...original, title: "Something never reviewed" })).status).toBe("DRAFT");
+    await expect(actOnListing(seller, id, hidden === "PAUSED" ? "resume" : "renew")).rejects.toMatchObject({ code: "CONFLICT" });
+    expect((await actOnListing(seller, id, "submit")).status).toBe("PENDING_REVIEW");
+  });
+
+  it("does not let a suspension turn an unreviewed listing into a resumable one", async () => {
+    const { id } = await createListing(seller, await draft());
+    const live = await makeListing(seller.id);
+    await setUserStatus(admin, seller.id, { status: "SUSPENDED", reason: "Checking" });
+    const status = async (x: string) => (await db.listing.findUniqueOrThrow({ where: { id: x } })).status;
+    expect([await status(id), await status(live.id)]).toEqual(["DRAFT", "PAUSED"]);
   });
 
   it("enforces category attributes, photos and ownership", async () => {

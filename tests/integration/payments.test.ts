@@ -8,7 +8,7 @@ import { activatePayout, makeListing, makeUser, resetDatabase } from "../support
 
 const gw = new TestGateway();
 let buyer: Actor, seller: Actor, admin: Actor;
-beforeAll(gw.start);
+beforeAll(() => gw.start());
 afterAll(async () => { await gw.stop(); await db.$disconnect(); });
 beforeEach(async () => {
   gw.reset();

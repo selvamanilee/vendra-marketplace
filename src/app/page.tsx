@@ -18,7 +18,7 @@ export default async function HomePage() {
   const sellHref = actor?.roles.includes("SELLER") ? "/seller/listings/new" : "/register/seller";
   return (
     <>
-      <section className="overflow-x-clip bg-band text-white">
+      <section data-has-search className="overflow-x-clip bg-band text-white">
         <div className="wrap grid items-center gap-x-12 lg:grid-cols-[1.1fr_1fr]">
           <div className="py-12 lg:py-20">
             <h1 className="text-[clamp(2.4rem,6.2vw,4.4rem)] leading-[0.98] font-extrabold [font-stretch:122%]">Buy it from someone nearby</h1>
@@ -28,7 +28,7 @@ export default async function HomePage() {
           {hung.length === 3 && (
             <div className="relative grid grid-cols-3 gap-4 self-start pb-12 sm:gap-6 lg:pb-16">
               {/* The string the listings hang from; it sags between the pegs. */}
-              <svg aria-hidden viewBox="0 0 600 60" preserveAspectRatio="none" className="absolute -inset-x-10 -top-px h-14 w-[calc(100%+5rem)] max-lg:-top-6"><path d="M0 4Q300 74 600 4" fill="none" stroke="var(--marigold)" strokeWidth="2" vectorEffect="non-scaling-stroke" /></svg>
+              <svg aria-hidden viewBox="0 0 600 60" preserveAspectRatio="none" className="absolute -inset-x-10 -top-px h-14 w-[calc(100%+5rem)]"><path d="M0 4Q300 74 600 4" fill="none" stroke="var(--marigold)" strokeWidth="2" vectorEffect="non-scaling-stroke" /></svg>
               {hung.map((l, i) => (
                 <Link key={l.id} href={`/l/${l.slug}`} className="hang relative block" style={{ marginTop: ["1.35rem", "2.1rem", "1.35rem"][i], "--delay": `${i * 0.14}s`, "--tilt": ["-2deg", "0.8deg", "2.2deg"][i] } as React.CSSProperties}>
                   <span aria-hidden className="mx-auto block h-7 w-px bg-marigold sm:h-10" />

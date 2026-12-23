@@ -53,7 +53,7 @@ export function ReportActions({ id }: { id: string }) {
 export function ComplaintReply({ id }: { id: string }) {
   const [internal, setInternal] = useState(false);
   return (
-    <ApiForm action={`/admin/complaints/${id}`} reset success={internal ? "Note saved" : "Reply sent"} extra={(v) => ({ body: v.body, isInternal: internal, ...(!internal && v.status ? { status: v.status } : {}) })}>
+    <ApiForm action={`/admin/complaints/${id}`} reset success={internal ? "Note saved" : "Reply sent"} onDone={() => setInternal(false)} extra={(v) => ({ body: v.body, isInternal: v.kind === "note", ...(v.kind === "reply" && v.status ? { status: v.status } : {}) })}>
       <Choices name="kind" label="What are you writing?" defaultValue="reply" onChange={(v) => setInternal(v === "note")} options={[{ value: "reply", label: "Reply", hint: "Emailed to the person" }, { value: "note", label: "Internal note", hint: "Only staff see this" }]} />
       <TextArea name="body" label={internal ? "Note" : "Reply"} rows={5} />
       {!internal && <Select name="status" label="After sending" options={[{ value: "IN_REVIEW", label: "Keep it open" }, { value: "RESOLVED", label: "Close as resolved" }, { value: "DISMISSED", label: "Close without action" }]} />}

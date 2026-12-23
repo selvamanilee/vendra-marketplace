@@ -113,12 +113,18 @@
   mask: radial-gradient(circle at 0.95em 50%, transparent calc(var(--hole) * 0.62), #000 calc(var(--hole) * 0.68));
 }
 
+/* The home page has its own search box, so the header leaves it out there. */
+body:has([data-has-search]) .header-search { display: none; }
+
 /* Hero: listings hung on a string. They swing once when the page loads. */
 .hang { transform-origin: 50% 0; animation: swing 2.6s cubic-bezier(0.3, 0, 0.3, 1) both; animation-delay: var(--delay, 0s); rotate: var(--tilt, 0deg); }
 @keyframes swing { 0% { transform: rotate(7deg); } 25% { transform: rotate(-5deg); } 50% { transform: rotate(3deg); } 75% { transform: rotate(-1.4deg); } 100% { transform: rotate(0); } }
 
 .skeleton { background: var(--sunken); border-radius: 0.5rem; animation: pulse-soft 1.6s ease-in-out infinite; }
 @keyframes pulse-soft { 50% { opacity: 0.55; } }
+
+/* Names and search words can be one long string. */
+h1, h2, h3 { overflow-wrap: anywhere; }
 
 dialog { margin: auto; }
 dialog::backdrop { background: rgb(5 20 14 / 0.55); }

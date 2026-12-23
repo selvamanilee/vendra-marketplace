@@ -34,21 +34,29 @@ export function StatTile({ label, value, kind = "number", change, note, href }: 
 export function TimeChart({ data, title, kind = "number" }: { data: { day: string; value: number }[]; title: string; kind?: Kind }) {
   const [at, setAt] = useState<number | null>(null);
   const id = useId();
-  const [W, H, L, R, T, B] = [640, 210, 58, 12, 12, 26];
+  // Drawn at the real width, so that labels keep their size on phones.
+  const [W, setW] = useState(560);
+  const box = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const watch = new ResizeObserver(([e]) => { if (e && e.contentRect.width > 0) setW(Math.round(e.contentRect.width)); });
+    if (box.current) watch.observe(box.current);
+    return () => watch.disconnect();
+  }, []);
+  const [H, L, R, T, B] = [210, 52, 8, 12, 26];
   const max = Math.max(...data.map((d) => d.value));
   const top = niceMax(max || 1, kind);
   const x = (i: number) => L + (i / Math.max(1, data.length - 1)) * (W - L - R);
   const y = (v: number) => T + (1 - v / top) * (H - T - B);
   const line = data.map((d, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(d.value).toFixed(1)}`).join("");
   const move = (e: PointerEvent<SVGSVGElement>) => {
-    const box = e.currentTarget.getBoundingClientRect();
-    const px = ((e.clientX - box.left) / box.width) * W;
+    const area = e.currentTarget.getBoundingClientRect();
+    const px = ((e.clientX - area.left) / area.width) * W;
     setAt(Math.max(0, Math.min(data.length - 1, Math.round(((px - L) / (W - L - R)) * (data.length - 1)))));
   };
   const total = data.reduce((s, d) => s + d.value, 0);
   const point = at === null ? null : data[at]!;
   return (
-    <figure>
+    <figure ref={box}>
       <figcaption className="mb-2 flex flex-wrap items-baseline justify-between gap-2">
         <span className="text-lg font-semibold">{title}</span>
         <span className="tabular text-muted" aria-live="polite">{point ? `${day(point.day)}: ${full(point.value, kind)}` : `${full(total, kind)} in ${data.length} days`}</span>

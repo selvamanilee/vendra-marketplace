@@ -54,7 +54,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <header className="sticky top-0 z-30 border-b border-line bg-surface">
           <div className="wrap flex min-h-16 flex-wrap items-center gap-x-4 gap-y-2 py-2.5">
             <Link href="/" aria-label={`${brand.name} home`} className="mr-auto md:mr-0"><Logo /></Link>
-            <div className="order-last w-full md:order-none md:mx-2 md:w-auto md:max-w-xl md:flex-1"><SearchBox /></div>
+            <div className="header-search order-last w-full md:order-none md:mx-2 md:w-auto md:max-w-xl md:flex-1"><SearchBox /></div>
             <div className="flex items-center gap-1 md:ml-auto">
               <ThemeToggle />
               {user ? <HeaderActions user={user} /> : <LinkButton href="/login" variant="quiet">Sign in</LinkButton>}

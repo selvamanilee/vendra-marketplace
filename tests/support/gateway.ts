@@ -17,7 +17,9 @@ export class TestGateway {
   mode: "ok" | "down" | "drop-refund-reply" | "reject-refund" = "ok";
   refundStatus = "processed";
 
-  start = () => new Promise<void>((resolve) => {
+  /** The most recent order opened at the provider. */
+  latest = () => [...this.orders.keys()].at(-1)!;
+  start = (port = Number(new URL(process.env.PAYMENTS_TEST_BASE_URL!).port)) => new Promise<void>((resolve) => {
     this.server = createServer(async (req, res) => {
       const chunks: Buffer[] = [];
       for await (const c of req) chunks.push(c as Buffer);
@@ -26,7 +28,7 @@ export class TestGateway {
       this.requests.push({ method: req.method!, path, body, headers: req.headers });
       const [status, reply] = this.handle(req.method!, path, body);
       res.writeHead(status, { "content-type": "application/json" }).end(JSON.stringify(reply));
-    }).listen(Number(new URL(process.env.PAYMENTS_TEST_BASE_URL!).port), "127.0.0.1", resolve);
+    }).listen(port, "127.0.0.1", resolve);
   });
   stop = () => new Promise((r) => this.server!.close(r));
   reset() { this.orders.clear(); this.requests.length = 0; this.mode = "ok"; this.refundStatus = "processed"; }

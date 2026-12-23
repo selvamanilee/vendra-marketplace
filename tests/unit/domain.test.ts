@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { citiesWithin, distanceKm, findCity } from "@/config/locations";
 import { redact } from "@/lib/logger";
-import { formatMoney, splitFee, toMinor } from "@/lib/money";
+import { formatMoney, formatMoneyCompact, splitFee, toMinor } from "@/lib/money";
 import { fillDays, percentChange } from "@/modules/analytics/domain";
 import { breaksTree, validateAttributes } from "@/modules/categories/domain";
 import { can, homeFor, safeRedirect } from "@/modules/identity/domain";
@@ -21,6 +21,9 @@ describe("money", () => {
     expect(toMinor(1.005 * 100)).toBe(10050);
     expect(formatMoney(12_34_567_00)).toBe("₹12,34,567");
     expect(formatMoney(12_345)).toBe("₹123.45");
+  });
+  it("shortens amounts the same way on every platform", () => {
+    expect([0, 95_000, 5_000_000, 12_00_000_00, 3_40_00_000_00].map((n) => formatMoneyCompact(n))).toEqual(["₹0", "₹950", "₹50K", "₹12L", "₹3.4Cr"]);
   });
   it("splits fees without losing a paisa", () => {
     for (const total of [1, 99, 101, 333_333, 1_999_999_999]) for (const bps of [0, 1, 250, 3000]) {
