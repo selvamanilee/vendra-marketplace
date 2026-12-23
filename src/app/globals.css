@@ -1,0 +1,147 @@
+@import "tailwindcss";
+@import "@fontsource-variable/anek-latin/standard.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+  --ground: #eef3f0;
+  --surface: #ffffff;
+  --sunken: #e3ebe6;
+  --ink: #14211b;
+  --muted: #52635b;
+  --line: #d0dbd5;
+  --leaf: #0f4a36;
+  --leaf-hover: #17644a;
+  --on-leaf: #ffffff;
+  --link: #0f5c42;
+  --band: #0f4a36;
+  --marigold: #ffb81f;
+  --on-marigold: #2b1d00;
+  --rani: #c2255c;
+  --danger: #b42318;
+  --danger-soft: #fbe9e7;
+  --warn: #8a5300;
+  --warn-soft: #fdf0d5;
+  --good: #17663f;
+  --good-soft: #dcf1e5;
+  --info: #1f5673;
+  --info-soft: #dfedf5;
+  --chart: #1a7f5a;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --ground: #0f211a;
+  --surface: #18302a;
+  --sunken: #12281f;
+  --ink: #ebf3ee;
+  --muted: #a3b8ae;
+  --line: #2c4a3f;
+  --leaf: #8bd8b4;
+  --leaf-hover: #a5e4c6;
+  --on-leaf: #0b2419;
+  --link: #8bd8b4;
+  --band: #0a1a14;
+  --rani: #ff7fab;
+  --danger: #ff9a8f;
+  --danger-soft: #46231f;
+  --warn: #ffd07a;
+  --warn-soft: #40310f;
+  --good: #8be0b0;
+  --good-soft: #173f2c;
+  --info: #9dd0ec;
+  --info-soft: #1a3a4a;
+  --chart: #3fa67c;
+}
+
+@theme inline {
+  --color-ground: var(--ground);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-leaf: var(--leaf);
+  --color-leaf-hover: var(--leaf-hover);
+  --color-on-leaf: var(--on-leaf);
+  --color-link: var(--link);
+  --color-band: var(--band);
+  --color-marigold: var(--marigold);
+  --color-on-marigold: var(--on-marigold);
+  --color-rani: var(--rani);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --font-sans: "Anek Latin Variable", system-ui, sans-serif;
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body { background: var(--ground); color: var(--ink); font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.5; }
+  h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+  h1 { font-weight: 700; font-stretch: 116%; letter-spacing: -0.015em; }
+  h2 { font-weight: 650; font-stretch: 110%; letter-spacing: -0.01em; }
+  h3 { font-weight: 600; }
+  :focus-visible { outline: 3px solid var(--marigold); outline-offset: 2px; border-radius: 4px; }
+  /* Marigold alone is too light against pale surfaces. */
+  :root:not([data-theme="dark"]) :focus-visible { box-shadow: 0 0 0 2px var(--ink); }
+  button, [role="button"], summary, select, label:has(input[type="checkbox"], input[type="radio"]) { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  ::selection { background: var(--marigold); color: var(--on-marigold); }
+}
+
+@utility wrap { width: 100%; max-width: 78rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2rem); }
+@utility tabular { font-variant-numeric: tabular-nums; }
+@utility control {
+  width: 100%; min-height: 2.75rem; border: 1px solid color-mix(in oklab, var(--muted) 70%, var(--line)); border-radius: 0.5rem;
+  background: var(--surface); padding: 0.5rem 0.75rem; color: var(--ink);
+  &::placeholder { color: var(--muted); }
+  &[aria-invalid="true"] { border-color: var(--danger); }
+}
+
+/* The die-cut price tag: a notched end with a punched hole. The one decorative idea in the product. */
+.price-tag {
+  --hole: 0.32em;
+  display: inline-flex; align-items: center; background: var(--marigold); color: var(--on-marigold);
+  font-weight: 700; font-stretch: 92%; line-height: 1; padding: 0.42em 0.7em 0.36em 1.45em; font-variant-numeric: tabular-nums; white-space: nowrap;
+  clip-path: polygon(0.75em 0, 100% 0, 100% 100%, 0.75em 100%, 0 50%);
+  mask: radial-gradient(circle at 0.95em 50%, transparent calc(var(--hole) * 0.62), #000 calc(var(--hole) * 0.68));
+}
+
+/* The home page has its own search box, so the header leaves it out there. */
+body:has([data-has-search]) .header-search { display: none; }
+
+/* Hero: listings hung on a string. They swing once when the page loads. */
+.hang { transform-origin: 50% 0; animation: swing 2.6s cubic-bezier(0.3, 0, 0.3, 1) both; animation-delay: var(--delay, 0s); rotate: var(--tilt, 0deg); }
+@keyframes swing { 0% { transform: rotate(7deg); } 25% { transform: rotate(-5deg); } 50% { transform: rotate(3deg); } 75% { transform: rotate(-1.4deg); } 100% { transform: rotate(0); } }
+
+.skeleton { background: var(--sunken); border-radius: 0.5rem; animation: pulse-soft 1.6s ease-in-out infinite; }
+@keyframes pulse-soft { 50% { opacity: 0.55; } }
+
+/* Names and search words can be one long string. */
+h1, h2, h3 { overflow-wrap: anywhere; }
+
+dialog { margin: auto; }
+dialog::backdrop { background: rgb(5 20 14 / 0.55); }
+dialog[open] { animation: rise 0.2s ease-out; }
+dialog[open]::backdrop { animation: fade 0.2s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(12px); } }
+@keyframes fade { from { opacity: 0; } }
+
+.prose { max-width: 68ch; }
+.prose > * + * { margin-top: 1em; }
+.prose h2 { font-size: 1.35rem; margin-top: 1.8em; }
+.prose h3 { font-size: 1.1rem; margin-top: 1.4em; }
+.prose ul { list-style: disc; padding-left: 1.3em; }
+.prose ol { list-style: decimal; padding-left: 1.4em; }
+.prose li + li { margin-top: 0.35em; }
+.prose a { color: var(--link); text-decoration: underline; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
