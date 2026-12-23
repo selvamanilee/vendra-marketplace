@@ -30,3 +30,8 @@ export async function requirePage(path: string, permission?: Permission): Promis
   if ((await pendingConsents(actor.id, actor.roles)).length) redirect(`/consent?next=${encodeURIComponent(path)}`);
   return actor;
 }
+
+/** Signed in, but not necessarily consented: for leaving the service or changing one's mind. */
+export async function requireSignIn(path: string): Promise<Actor> {
+  return (await getActor()) ?? redirect(`/login?next=${encodeURIComponent(path)}`);
+}

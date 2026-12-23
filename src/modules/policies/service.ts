@@ -1,11 +1,13 @@
 import "server-only";
 import type { z } from "zod";
+import { brand } from "@/config/brand";
 import { db, type Tx } from "@/lib/db";
 import { conflict, invalid, notFound } from "@/lib/errors";
 import { requestIpHash, requestUserAgent } from "@/lib/request-context";
 import type { PolicyType, Role } from "@/generated/prisma/enums";
 import { audit } from "@/modules/audit/service";
 import { assertCan, type Actor } from "@/modules/identity/domain";
+import { getSetting } from "@/modules/settings/service";
 import { outstanding } from "./domain";
 import type { consentSchema, policyDraftSchema, policyUpdateSchema } from "./schemas";
 
@@ -132,4 +134,15 @@ export async function actOnPolicy(actor: Actor, id: string, action: "publish" | 
     await audit({ actorId: actor.id, action: `policy.${action}`, entityType: "PolicyDocument", entityId: id, metadata: { type: policy.type, version: policy.version } }, tx);
   });
   return { id };
+}
+
+/** Fills {{placeholders}} from settings, so contact details change in one place. Unset values say so. */
+export async function renderPolicy(body: string): Promise<string> {
+  const [grievance, business] = [await getSetting("grievance"), await getSetting("business")];
+  const values: Record<string, string> = {
+    brand: brand.name, supportEmail: brand.supportEmail, legalName: business.legalName, registeredAddress: business.registeredAddress,
+    officerName: grievance.officerName, officerEmail: grievance.officerEmail, officerPhone: grievance.officerPhone, officerAddress: grievance.officeAddress,
+    acknowledgeHours: String(grievance.acknowledgeHours), resolveDays: String(grievance.resolveDays),
+  };
+  return body.replace(/\{\{(\w+)\}\}/g, (all, key: string) => (key in values ? values[key] || "[to be published]" : all));
 }

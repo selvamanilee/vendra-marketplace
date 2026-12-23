@@ -168,11 +168,11 @@ export async function updateListing(actor: Actor, id: string, input: ListingInpu
     await tx.listing.update({ where: { id }, data });
     let status = before.status;
     const changed = needsReview({ ...before, mediaIds: before.media.map((m) => m.id) }, { ...data, mediaIds: input.mediaIds });
-    if (["ACTIVE", "PENDING_REVIEW", "PAUSED"].includes(status)) {
+    if (["ACTIVE", "PENDING_REVIEW", "PAUSED", "EXPIRED"].includes(status)) {
       if (!images) throw invalid("Add at least one photo.", { mediaIds: "Keep at least one photo" });
-      if (changed && status !== "PAUSED") status = await submitForReview(tx, id);
-      // A paused listing was already approved; edited content must be reviewed before it returns.
-      if (changed && status === "PAUSED") { status = "DRAFT"; await tx.listing.update({ where: { id }, data: { status } }); }
+      // Resuming and renewing skip review, so edited content must first go back to being a draft.
+      if (changed && (status === "PAUSED" || status === "EXPIRED")) { status = "DRAFT"; await tx.listing.update({ where: { id }, data: { status } }); }
+      else if (changed) status = await submitForReview(tx, id);
     }
     await audit({ actorId: actor.id, action: "listing.updated", entityType: "Listing", entityId: id, metadata: { status, priceFrom: before.priceMinor, priceTo: data.priceMinor } }, tx);
     return { id, slug: before.slug, status };
@@ -233,7 +233,6 @@ export async function listForModeration(actor: Actor, filter: PageInput & { stat
         seller: { select: { id: true, name: true, createdAt: true, sellerProfile: { select: { displayName: true } } } },
         moderation: { orderBy: { createdAt: "desc" }, take: 3 },
       },
-      omit: { searchVector: true } as never,
     }),
     db.listing.count({ where }),
   ]);
@@ -275,3 +274,6 @@ export async function moderateListing(actor: Actor, id: string, input: z.output<
 /** Cron: takes listings past their lifetime off the market. */
 export const expireListings = async () =>
   (await db.listing.updateMany({ where: { status: "ACTIVE", expiresAt: { lt: new Date() } }, data: { status: "EXPIRED" } })).count;
+
+export const getSitemapListings = () =>
+  db.listing.findMany({ where: { status: "ACTIVE" }, orderBy: { publishedAt: "desc" }, take: 5000, select: { slug: true, updatedAt: true } });

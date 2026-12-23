@@ -60,3 +60,13 @@ export async function setReviewHidden(actor: Actor, id: string, hidden: boolean)
   });
   return { hidden };
 }
+
+export async function listReviewsForAdmin(actor: Actor, filter: PageInput & { hidden?: boolean }) {
+  assertCan(actor, "admin:moderate");
+  const where = filter.hidden === undefined ? {} : { isHidden: filter.hidden };
+  const [items, total] = await Promise.all([
+    db.review.findMany({ where, orderBy: { createdAt: "desc" }, ...window(filter), include: { author: { select: { name: true } }, subject: { select: { name: true } }, order: { select: { itemTitle: true } } } }),
+    db.review.count({ where }),
+  ]);
+  return paged(items, total, filter);
+}

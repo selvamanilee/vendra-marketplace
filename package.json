@@ -20,7 +20,7 @@
     "db:migrate": "prisma migrate dev",
     "db:deploy": "prisma migrate deploy",
     "db:seed": "tsx prisma/seed.ts",
-    "db:seed:demo": "tsx prisma/seed-demo.ts",
+    "db:seed:demo": "tsx --conditions=react-server prisma/seed-demo.ts",
     "admin:create": "tsx --conditions=react-server scripts/create-admin.ts",
     "env:check": "tsx scripts/check-env.ts",
     "postinstall": "prisma generate"

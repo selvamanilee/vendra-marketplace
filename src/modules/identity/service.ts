@@ -314,7 +314,11 @@ export async function setUserStatus(actor: Actor, id: string, input: { status: "
     const suspend = input.status === "SUSPENDED";
     await tx.user.update({ where: { id }, data: { status: input.status, suspendedReason: suspend ? input.reason : null, ...(suspend && { sessionVersion: { increment: 1 } }) } });
     // Live listings of a suspended seller must not keep attracting buyers.
-    if (suspend) await tx.listing.updateMany({ where: { sellerId: id, status: { in: ["ACTIVE", "PENDING_REVIEW"] } }, data: { status: "PAUSED" } });
+    if (suspend) {
+      await tx.listing.updateMany({ where: { sellerId: id, status: "ACTIVE" }, data: { status: "PAUSED" } });
+      // Never "paused": a paused listing can be resumed without review.
+      await tx.listing.updateMany({ where: { sellerId: id, status: "PENDING_REVIEW" }, data: { status: "DRAFT" } });
+    }
     await audit({ actorId: actor.id, action: suspend ? "user.suspended" : "user.reinstated", entityType: "User", entityId: id, metadata: { reason: input.reason } }, tx);
   });
   return { status: input.status };

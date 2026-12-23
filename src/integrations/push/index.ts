@@ -1,5 +1,5 @@
 import "server-only";
-import webpush from "web-push";
+import { sendNotification } from "web-push";
 import { env } from "@/config/env";
 
 export function pushPublicKey(): string | null {
@@ -14,7 +14,7 @@ export async function sendPush(
   const e = env();
   if (!pushPublicKey()) return "disabled";
   try {
-    await webpush.sendNotification(
+    await sendNotification(
       { endpoint: subscription.endpoint, keys: { p256dh: subscription.p256dh, auth: subscription.auth } },
       JSON.stringify(payload),
       { TTL: 86_400, timeout: 8_000, vapidDetails: { subject: e.VAPID_SUBJECT!, publicKey: e.VAPID_PUBLIC_KEY!, privateKey: e.VAPID_PRIVATE_KEY! } },

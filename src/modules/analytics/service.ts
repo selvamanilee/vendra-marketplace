@@ -14,6 +14,18 @@ const localDay = (column: Prisma.Sql) => Prisma.sql`to_char(${column} AT TIME ZO
 /** A sale counts once the order is firm and was not cancelled. */
 const SOLD = Prisma.sql`"status" IN ('CONFIRMED', 'DISPATCHED', 'COMPLETED')`;
 
+/** What is waiting for the seller to act. */
+export async function getSellerToDo(actor: Actor) {
+  assertCan(actor, "seller:portal");
+  const sellerId = actor.id;
+  const [requests, dispatch, rejected] = await Promise.all([
+    db.purchaseRequest.count({ where: { sellerId, status: "PENDING", expiresAt: { gt: new Date() } } }),
+    db.order.count({ where: { sellerId, status: "CONFIRMED" } }),
+    db.listing.count({ where: { sellerId, status: "REJECTED" } }),
+  ]);
+  return { requests, dispatch, rejected };
+}
+
 export async function getSellerAnalytics(actor: Actor, days = 30) {
   assertCan(actor, "seller:portal");
   const id = actor.id;
@@ -22,11 +34,7 @@ export async function getSellerAnalytics(actor: Actor, days = 30) {
     db.$queryRaw<Row[]>`SELECT ${localDay(Prisma.sql`"createdAt"`)} AS day, sum("totalMinor")::float8 AS value FROM "Order" WHERE "sellerId" = ${id} AND ${SOLD} AND "createdAt" >= ${since(days)} GROUP BY 1`,
     db.$queryRaw<{ n: number; total: number }[]>`SELECT count(*)::int AS n, coalesce(sum("totalMinor"), 0)::float8 AS total FROM "Order" WHERE "sellerId" = ${id} AND ${SOLD} AND "createdAt" >= ${since(days)}`,
     db.$queryRaw<{ n: number; total: number }[]>`SELECT count(*)::int AS n, coalesce(sum("totalMinor"), 0)::float8 AS total FROM "Order" WHERE "sellerId" = ${id} AND ${SOLD} AND "createdAt" >= ${since(days * 2)} AND "createdAt" < ${since(days)}`,
-    Promise.all([
-      db.purchaseRequest.count({ where: { sellerId: id, status: "PENDING", expiresAt: { gt: new Date() } } }),
-      db.order.count({ where: { sellerId: id, status: "CONFIRMED" } }),
-      db.listing.count({ where: { sellerId: id, status: "REJECTED" } }),
-    ]),
+    getSellerToDo(actor),
     db.listing.findMany({ where: { sellerId: id, status: { not: "REMOVED" }, viewCount: { gt: 0 } }, orderBy: { viewCount: "desc" }, take: 5, select: { id: true, title: true, slug: true, viewCount: true, _count: { select: { wishlistedBy: true, conversations: true } } } }),
     db.listing.count({ where: { sellerId: id, status: "ACTIVE" } }),
   ]);
@@ -34,7 +42,7 @@ export async function getSellerAnalytics(actor: Actor, days = 30) {
   return {
     days, views: viewSeries, sales: fillDays(sales, days, today()), viewTotal: viewSeries.reduce((s, d) => s + d.value, 0),
     orders: totals[0]!.n, revenueMinor: totals[0]!.total, revenueChange: percentChange(totals[0]!.total, before[0]!.total),
-    toDo: { requests: open[0], dispatch: open[1], rejected: open[2] }, top, activeListings: listings,
+    toDo: open, top, activeListings: listings,
   };
 }
 

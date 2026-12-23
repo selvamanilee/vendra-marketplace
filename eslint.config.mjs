@@ -12,6 +12,13 @@ const config = [
   ...next,
   ...nextTs,
   {
+    rules: {
+      // Signing in, out or accepting policies reloads the page on purpose, so nothing from the previous session stays in memory.
+      "@next/next/no-location-assign-relative-destination": "off",
+      "@typescript-eslint/no-unused-vars": ["warn", { argsIgnorePattern: "^_", varsIgnorePattern: "^_", ignoreRestSiblings: true }],
+    },
+  },
+  {
     files: ["src/app/**", "src/components/**"],
     rules: { "@typescript-eslint/no-restricted-imports": ["error", { patterns: [noDatabase] }] },
   },
@@ -29,7 +36,7 @@ const config = [
     rules: {
       "@typescript-eslint/no-restricted-imports": [
         "error",
-        { patterns: [{ ...noDatabase, allowTypeImports: true }, { group: ["next", "next/*", "react", "@/integrations/*"], message: "Domain code is pure." }] },
+        { patterns: [{ ...noDatabase, allowTypeImports: true }, { group: ["next", "next/*", "react", "@/integrations/*"], allowTypeImports: true, message: "Domain code is pure." }] },
       ],
     },
   },
