@@ -5,7 +5,7 @@ const has = (...keys: string[]) => keys.every((k) => process.env[k]);
 const checks: [string, boolean, boolean][] = [
   ["Database (DATABASE_URL)", has("DATABASE_URL"), true],
   ["Sessions (AUTH_SECRET, 32+ characters)", (process.env.AUTH_SECRET ?? "").length >= 32, true],
-  ["Public address (APP_URL)", has("APP_URL"), true],
+  ["Public address (APP_URL)", has("APP_URL") || has("VERCEL_PROJECT_PRODUCTION_URL"), true],
   ["Scheduled jobs (CRON_SECRET)", has("CRON_SECRET"), true],
   ["Email (RESEND_API_KEY, EMAIL_FROM)", has("RESEND_API_KEY", "EMAIL_FROM"), true],
   ["Uploads (BLOB_READ_WRITE_TOKEN)", has("BLOB_READ_WRITE_TOKEN"), true],
