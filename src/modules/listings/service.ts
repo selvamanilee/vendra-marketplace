@@ -12,7 +12,7 @@ import { audit } from "@/modules/audit/service";
 import { validateAttributes } from "@/modules/categories/domain";
 import { findCategory, getCategoryTree } from "@/modules/categories/service";
 import { assertCan, assertVerified, can, type Actor } from "@/modules/identity/domain";
-import { MEDIA_LIMITS } from "@/modules/media/domain";
+import { MEDIA_LIMITS, parseMarks, photoProblem, type MediaDetail } from "@/modules/media/domain";
 import { notify } from "@/modules/notifications/service";
 import { hasActivePayoutAccount } from "@/modules/sellers/service";
 import { getSetting } from "@/modules/settings/service";
@@ -103,22 +103,35 @@ async function prepare(actor: Actor, input: ListingInput) {
 }
 
 /** Attaches exactly these uploads, in this order. Anything else is detached and swept later. */
-async function attachMedia(tx: Tx, actor: Actor, listingId: string, mediaIds: string[]) {
+async function attachMedia(tx: Tx, actor: Actor, listingId: string, { mediaIds, mediaDetails }: Pick<ListingInput, "mediaIds" | "mediaDetails">) {
   const assets = await tx.mediaAsset.findMany({ where: { id: { in: mediaIds }, ownerId: actor.id, OR: [{ listingId: null }, { listingId }] } });
   if (assets.length !== new Set(mediaIds).size || assets.length !== mediaIds.length) throw invalid("Some photos are no longer available. Upload them again.", { mediaIds: "Upload the photos again" });
   const videos = assets.filter((a) => a.kind === "VIDEO").length;
   if (videos > MEDIA_LIMITS.videosPerListing) throw invalid("Add one video at most.", { mediaIds: "Add one video at most" });
-  if (assets.length - videos > MEDIA_LIMITS.imagesPerListing) throw invalid("Add 10 photos at most.", { mediaIds: "Add 10 photos at most" });
+  const kinds = new Map(assets.map((a) => [a.id, a.kind]));
+  const detail = (id: string): MediaDetail => {
+    const { view, marks } = mediaDetails[id] ?? { view: null, marks: [] };
+    return kinds.get(id) === "VIDEO" ? { view: null, marks: [] } : { view, marks: view === "DAMAGE" ? marks : [] };
+  };
+  const isSpin = (id: string) => detail(id).view === "SPIN";
+  const spin = mediaIds.filter(isSpin);
+  if (spin.length > MEDIA_LIMITS.spinFrames) throw invalid("The 360° view has too many pictures.", { mediaIds: `Use ${MEDIA_LIMITS.spinFrames} pictures at most for the 360° view` });
+  if (assets.length - videos - spin.length > MEDIA_LIMITS.imagesPerListing) throw invalid(`Add ${MEDIA_LIMITS.imagesPerListing} photos at most.`, { mediaIds: `Add ${MEDIA_LIMITS.imagesPerListing} photos at most` });
   await tx.mediaAsset.updateMany({ where: { listingId, id: { notIn: mediaIds } }, data: { listingId: null } });
-  for (const [position, id] of mediaIds.entries()) await tx.mediaAsset.update({ where: { id }, data: { listingId, position } });
-  return assets.length - videos;
+  // The cover is always an ordinary photo, so 360° frames go last.
+  const ordered = [...mediaIds.filter((id) => !isSpin(id)), ...spin];
+  for (const [position, id] of ordered.entries()) await tx.mediaAsset.update({ where: { id }, data: { listingId, position, ...detail(id) } });
 }
+
+const detailsOf = (media: { id: string; view: MediaDetail["view"]; marks: unknown }[]) =>
+  media.map((m) => ({ id: m.id, view: m.view, marks: parseMarks(m.marks).map(({ x, y, note }) => ({ x, y, note })) }));
 
 /** Sends a listing to review, or publishes it when the rules allow. */
 async function submitForReview(tx: Tx, listingId: string): Promise<ListingStatus> {
   const [moderation, commerce] = [await getSetting("moderation"), await getSetting("commerce")];
   const listing = await tx.listing.findUniqueOrThrow({ where: { id: listingId }, include: { media: { where: { kind: "IMAGE" } } } });
-  if (!listing.media.length) throw invalid("Add at least one photo.", { mediaIds: "Buyers skip listings without photos. Add at least one." });
+  const problem = photoProblem(listing.media);
+  if (problem) throw invalid("Your photos need a little more.", { mediaIds: problem });
   const flags = reviewFlags(listing, moderation.blockedKeywords);
   const publish = moderation.mode === "FLAGGED_ONLY" && !flags.length;
   const now = new Date();
@@ -139,7 +152,7 @@ export async function createListing(actor: Actor, input: ListingInput & { submit
   const data = await prepare(actor, input);
   return db.$transaction(async (tx) => {
     const listing = await tx.listing.create({ data: { ...data, sellerId: actor.id, slug: `${slugify(data.title)}-${randomToken().toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 7)}` } });
-    await attachMedia(tx, actor, listing.id, input.mediaIds);
+    await attachMedia(tx, actor, listing.id, input);
     const status = input.submit ? await submitForReview(tx, listing.id) : listing.status;
     await audit({ actorId: actor.id, action: "listing.created", entityType: "Listing", entityId: listing.id, metadata: { status } }, tx);
     return { id: listing.id, slug: listing.slug, status };
@@ -164,12 +177,15 @@ export async function updateListing(actor: Actor, id: string, input: ListingInpu
     await tx.$queryRaw`SELECT 1 FROM "Listing" WHERE "id" = ${id} FOR UPDATE`;
     const before = await ownListing(actor, id, tx);
     if (!EDITABLE.includes(before.status)) throw conflict("This item is reserved or sold, so it cannot be edited.");
-    const images = await attachMedia(tx, actor, id, input.mediaIds);
+    await attachMedia(tx, actor, id, input);
+    const media = await tx.mediaAsset.findMany({ where: { listingId: id }, orderBy: { position: "asc" } });
     await tx.listing.update({ where: { id }, data });
     let status = before.status;
-    const changed = needsReview({ ...before, mediaIds: before.media.map((m) => m.id) }, { ...data, mediaIds: input.mediaIds });
+    const changed = needsReview({ ...before, mediaDetails: detailsOf(before.media) }, { ...data, mediaDetails: detailsOf(media) });
     if (["ACTIVE", "PENDING_REVIEW", "PAUSED", "EXPIRED"].includes(status)) {
-      if (!images) throw invalid("Add at least one photo.", { mediaIds: "Keep at least one photo" });
+      // Listings from before the five-photo rule can still change their price.
+      const problem = photoProblem(media.filter((m) => m.kind === "IMAGE"));
+      if (problem && changed) throw invalid("Your photos need a little more.", { mediaIds: problem });
       // Resuming and renewing skip review, so edited content must first go back to being a draft.
       if (changed && (status === "PAUSED" || status === "EXPIRED")) { status = "DRAFT"; await tx.listing.update({ where: { id }, data: { status } }); }
       else if (changed) status = await submitForReview(tx, id);
@@ -229,7 +245,7 @@ export async function listForModeration(actor: Actor, filter: PageInput & { stat
     db.listing.findMany({
       where, orderBy: filter.status === "PENDING_REVIEW" ? { submittedAt: "asc" } : { updatedAt: "desc" }, ...window(filter),
       include: {
-        media: { orderBy: { position: "asc" }, take: 4 }, category: { select: { name: true } },
+        media: { orderBy: { position: "asc" }, where: { OR: [{ view: null }, { view: { not: "SPIN" } }] } }, category: { select: { name: true } },
         seller: { select: { id: true, name: true, createdAt: true, sellerProfile: { select: { displayName: true } } } },
         moderation: { orderBy: { createdAt: "desc" }, take: 3 },
       },

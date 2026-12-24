@@ -41,7 +41,10 @@ export function reviewFlags(listing: { title: string; description: string; price
 
 /** Changing what is being sold needs a fresh review. Changing the price does not. */
 export function needsReview(before: Record<string, unknown>, after: Record<string, unknown>): boolean {
-  return ["title", "description", "categoryId", "condition", "attributes", "mediaIds"].some((k) => stable(before[k]) !== stable(after[k]));
+  return ["title", "description", "categoryId", "condition", "attributes", "mediaIds", "mediaDetails"].some((k) => stable(before[k]) !== stable(after[k]));
 }
 const stable = (v: unknown): string =>
   v && typeof v === "object" && !Array.isArray(v) ? JSON.stringify(Object.entries(v).sort(([a], [b]) => a.localeCompare(b))) : JSON.stringify(v);
+
+/** Sample listings with real photographs. The drawn ones say "Sample" in the picture itself. */
+export const isPhotoSample = (l: { id: string }) => l.id.startsWith("sample-photo-");

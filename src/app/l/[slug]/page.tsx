@@ -16,7 +16,9 @@ import { load } from "@/lib/load";
 import { getActor } from "@/lib/session";
 import { listAddresses } from "@/modules/addresses/service";
 import { can } from "@/modules/identity/domain";
+import { isPhotoSample } from "@/modules/listings/domain";
 import { getListingPage } from "@/modules/listings/service";
+import { parseMarks } from "@/modules/media/domain";
 import { averageRating } from "@/modules/sellers/service";
 import { getSavedIds } from "@/modules/wishlist/service";
 
@@ -37,7 +39,7 @@ export default async function ListingPage({ params }: Props) {
   const saved = await getSavedIds(actor, related.map((r) => r.id));
   const viewer = !actor ? "guest" : !can(actor, "buyer:purchase") ? "no-buyer" : !actor.emailVerified ? "unverified" : "member";
   const jsonLd = {
-    "@context": "https://schema.org", "@type": "Product", name: listing.title, description: listing.description, image: listing.media.filter((m) => m.kind === "IMAGE").map((m) => new URL(m.url, appUrl()).toString()),
+    "@context": "https://schema.org", "@type": "Product", name: listing.title, description: listing.description, image: listing.media.filter((m) => m.kind === "IMAGE" && m.view !== "SPIN").map((m) => new URL(m.url, appUrl()).toString()),
     offers: { "@type": "Offer", price: listing.priceMinor / 100, priceCurrency: listing.currency, availability: `https://schema.org/${listing.status === "ACTIVE" ? "InStock" : "SoldOut"}`, itemCondition: `https://schema.org/${listing.condition === "NEW" ? "NewCondition" : "UsedCondition"}`, url: appUrl(`/l/${listing.slug}`) },
   };
   return (
@@ -49,10 +51,11 @@ export default async function ListingPage({ params }: Props) {
         <Link className="hover:text-ink hover:underline" href={`/search?category=${listing.category.slug}`}>{listing.category.name}</Link>
       </nav>
       <div className="grid gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_23rem]">
-        <div className="min-w-0"><Gallery items={listing.media.map(({ id, kind, url }) => ({ id, kind, url }))} title={listing.title} /></div>
+        <div className="min-w-0"><Gallery items={listing.media.map(({ id, kind, url, width, height, view, marks, credit }) => ({ id, kind, url, width, height, view, marks: parseMarks(marks), credit }))} title={listing.title} /></div>
         <div className="lg:row-span-2">
           <div className="grid gap-5 lg:sticky lg:top-24">
             <div><h1 className="text-[1.7rem]">{listing.title}</h1><p className="mt-2 text-muted">{listing.locality ? `${listing.locality}, ` : ""}{listing.city}, {listing.state}{listing.publishedAt && `. Listed ${timeAgo(listing.publishedAt)}.`}</p></div>
+            {isPhotoSample(listing) && <Notice tone="warn"><strong className="font-semibold">Sample listing.</strong> This item is not for sale.</Notice>}
             <div className="flex flex-wrap items-center gap-3"><PriceTag minor={listing.priceMinor} currency={listing.currency} className="text-3xl" /><span className="text-muted">{listing.negotiable ? "Open to offers" : "Fixed price"}</span></div>
             {isOwner ? <Notice><p className="mb-3">This is your listing{listing.status !== "ACTIVE" ? ", and buyers cannot order it right now" : ""}.</p><LinkButton href={`/seller/listings/${listing.id}/edit`} variant="secondary" size="sm">Edit listing</LinkButton></Notice>
               : listing.status === "ACTIVE" ? <PurchasePanel listing={{ id: listing.id, title: listing.title, priceMinor: listing.priceMinor, currency: listing.currency, quantity: listing.quantity, negotiable: listing.negotiable, allowDirect: listing.allowDirect }} online={onlineAvailable} addresses={addresses.map((a) => ({ id: a.id, label: a.label, line: `${a.line1}, ${a.city}` }))} viewer={viewer} />

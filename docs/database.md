@@ -34,3 +34,7 @@ Commit the new folder. CI fails if the schema and the migrations differ. Product
 - Deleting an account removes the profile, contact details, addresses, tokens and history, and renames the person to "Deleted user". Orders, payments, consents and audit entries stay as transaction records. **Have counsel confirm how long.**
 - The daily job removes spent tokens, rate-limit counters, idempotency keys after 7 days, viewing history after 90, notifications after 180, and uploads that no listing uses.
 - Backups come from the database provider. Turn on point-in-time recovery and test a restore.
+
+## Listing photos
+
+`MediaAsset.view` says what a photo shows, and `SPIN` rows, in `position` order, are the frames of the 360° view. `marks` holds the damage a seller pointed out. A change to photos, views or marks sends a live listing back to review. Listings from before the five-photo rule stay live and can change their price, but need five photos at their next content change. Photos uploaded before the watermark was added do not have one. `credit` names the author and licence of sample photographs, see [photo credits](photo-credits.md).

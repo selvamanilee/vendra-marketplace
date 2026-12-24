@@ -72,7 +72,7 @@ Base path `/api/v1`. The web app uses this same API, so everything here is in us
 | `POST` | `/listings` | Create a draft, or publish with `submit` |  | 30 per 60 min |
 | `GET` | `/search/suggest` | Search suggestions | public |  |
 | `DELETE` | `/media/:id` | Delete an unused upload |  |  |
-| `POST` | `/media` | Upload one image, or a video in development (multipart field `file`) |  | 60 per 10 min |
+| `POST` | `/media` | Upload one image, or a video in development (multipart field `file`). Photos get the brand name as a watermark. `spin=1` marks a frame of a 360° view |  | 150 per 10 min |
 | `POST` | `/media/video-token` | Token for a direct video upload to Blob |  | 60 per 10 min |
 | `POST` | `/media/videos` | Register a video after the upload |  |  |
 | `PUT` | `/wishlist/:id` | Save |  |  |
@@ -155,3 +155,13 @@ Base path `/api/v1`. The web app uses this same API, so everything here is in us
 | any | `/api/auth/*` | Browser | Auth.js |
 
 A webhook is stored once per provider event. Its content is only a hint: the server asks the provider for the real state before it changes an order.
+
+### Photos on a listing
+
+`POST /listings` and `PUT /listings/:id` take `mediaIds` (the order buyers see) and `mediaDetails`, an object keyed by media id:
+
+```json
+{ "mediaDetails": { "<id>": { "view": "DAMAGE", "marks": [{ "x": 0.25, "y": 0.5, "note": "Crack in the corner" }] } } }
+```
+
+`view` is `FRONT`, `BACK`, `LEFT`, `RIGHT`, `TOP`, `BOTTOM`, `DETAIL`, `DAMAGE`, `SPIN` or `null`. `x` and `y` run from 0 to 1 across the photo. To be published, a listing needs at least 5 photos besides `SPIN` frames, 8 to 24 frames if it has a 360° view, and at least one mark on every `DAMAGE` photo.

@@ -278,6 +278,19 @@ enum MediaKind {
   VIDEO
 }
 
+/// What a photo shows. SPIN frames are played in order as the 360° view.
+enum MediaView {
+  FRONT
+  BACK
+  LEFT
+  RIGHT
+  TOP
+  BOTTOM
+  DETAIL
+  DAMAGE
+  SPIN
+}
+
 model MediaAsset {
   id          String    @id @default(cuid())
   ownerId     String
@@ -291,6 +304,11 @@ model MediaAsset {
   width       Int?
   height      Int?
   position    Int       @default(0)
+  view        MediaView?
+  /// Damage the seller pointed out: [{ x, y, note }], with x and y from 0 to 1.
+  marks       Json      @default("[]")
+  /// Photographer and licence, for sample photos that come from a public source.
+  credit      String?
   createdAt   DateTime  @default(now())
   owner       User      @relation(fields: [ownerId], references: [id], onDelete: Cascade)
   listing     Listing?  @relation(fields: [listingId], references: [id], onDelete: SetNull)

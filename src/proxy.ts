@@ -34,4 +34,4 @@ export function proxy(request: NextRequest) {
   return response;
 }
 
-export const config = { matcher: [{ source: "/((?!api/|_next/static|_next/image|icons/|sw.js|offline.html|favicon.ico|manifest.webmanifest).*)" }] };
+export const config = { matcher: [{ source: "/((?!api/|_next/static|_next/image|icons/|samples/|sw.js|offline.html|favicon.ico|manifest.webmanifest).*)" }] };

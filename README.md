@@ -6,7 +6,7 @@ It is one Next.js application with four parts: the public marketplace, a buyer p
 
 ## Run it locally
 
-You need Node 22 or newer and PostgreSQL 16 or newer.
+You need Node 22 and PostgreSQL 16 or newer.
 
 ```bash
 npm install
@@ -35,6 +35,8 @@ Without provider keys, development writes emails to `.data/mail`, stores uploads
 | `npm test` | Unit and integration tests. Needs a database whose name contains `test` (`TEST_DATABASE_URL`) |
 | `npm run test:e2e` | Browser tests against the production build. Run `npm run build` first. Needs `E2E_DATABASE_URL`; the tests delete and rebuild that database |
 | `npm run db:seed` | Categories and draft policies. Safe to repeat |
+| `npm run db:samples -- add` (or `remove`) | Clearly marked sample listings for a trial site |
+| `npm run samples:photos` | Fetches and watermarks the sample photographs listed in `prisma/photo-products.json` |
 | `npm run admin:create` | Makes the first administrator from `ADMIN_EMAIL` and `ADMIN_PASSWORD` |
 | `npm run env:check` | Lists missing production settings |
 

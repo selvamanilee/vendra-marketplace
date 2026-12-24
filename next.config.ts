@@ -5,8 +5,10 @@ const config: NextConfig = {
   agentRules: false,
   experimental: { agentUpgrade: false },
   serverExternalPackages: ["sharp", "pg"],
+  // Read at run time to draw the brand name on photos. Servers have no fonts of their own.
+  outputFileTracingIncludes: { "/api/v1/media": ["./node_modules/@fontsource/anek-latin/files/anek-latin-latin-700-normal.woff"] },
   images: {
-    localPatterns: [{ pathname: "/api/v1/media/files/**" }],
+    localPatterns: [{ pathname: "/api/v1/media/files/**" }, { pathname: "/samples/**" }],
     remotePatterns: [{ protocol: "https", hostname: "*.public.blob.vercel-storage.com" }],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 86_400,

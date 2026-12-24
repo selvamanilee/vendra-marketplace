@@ -23,7 +23,8 @@
 | 19 | PWA and notifications | Done; push never delivered to a device | Browser (offline, manifest) |
 | 20 | Security and audit log | Done; no staff second factor | Unit, integration, browser |
 | 21 | Testing | Done | |
-| 22 | Vercel deployment | Configured; never deployed | |
+| 22 | Vercel deployment | Trial site live | |
+| 23 | Labelled views, 360° view, damage marks, watermark | Done | Unit, integration, browser |
 
 What remains is in [production readiness](production-readiness.md).
 

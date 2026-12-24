@@ -1,4 +1,6 @@
+import sharp from "sharp";
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
+import { readLocal } from "@/integrations/storage";
 import { db } from "@/lib/db";
 import { consume } from "@/lib/rate-limit";
 import type { Actor } from "@/modules/identity/domain";
@@ -25,9 +27,14 @@ afterAll(() => db.$disconnect());
 
 const request = { quantity: 1, paymentMethod: "DIRECT", fulfilment: "MEETUP", addressId: null, note: null } as const;
 const search = (q: Record<string, string>) => searchListings(searchSchema.parse(q));
+async function photos(n: number, spin = false) {
+  const [file, ids] = [await photo("jpeg", 320), [] as string[]];
+  for (let i = 0; i < n; i++) ids.push((await uploadMedia(seller, file, spin)).id);
+  return ids;
+}
 async function draft(over: Record<string, unknown> = {}) {
-  const [category, media] = [await db.category.findUniqueOrThrow({ where: { slug: "smartphones" } }), await uploadMedia(seller, await photo())];
-  return createListingSchema.parse({ title: "iPhone 13 in great shape", description: "Bought in 2022, always in a case. Battery health 88%.", categoryId: category.id, price: 32500, condition: "GOOD", city: "Pune", attributes: { brand: "Apple", storage: "128 GB", bogus: "x" }, mediaIds: [media.id], submit: true, ...over });
+  const [category, media] = [await db.category.findUniqueOrThrow({ where: { slug: "smartphones" } }), over.mediaIds ? [] : await photos(5)];
+  return createListingSchema.parse({ title: "iPhone 13 in great shape", description: "Bought in 2022, always in a case. Battery health 88%.", categoryId: category.id, price: 32500, condition: "GOOD", city: "Pune", attributes: { brand: "Apple", storage: "128 GB", bogus: "x" }, mediaIds: media, submit: true, ...over });
 }
 
 describe("listing lifecycle", () => {
@@ -82,6 +89,44 @@ describe("listing lifecycle", () => {
     const { id } = await createListing(seller, await draft());
     await expect(actOnListing(other, id, "pause")).rejects.toMatchObject({ code: "NOT_FOUND" });
     await expect(moderateListing(seller, id, { decision: "APPROVED", reason: null })).rejects.toMatchObject({ code: "FORBIDDEN" });
+  });
+
+  it("needs five photos, and marks wherever a photo shows damage", async () => {
+    const publish = async (mediaIds: string[], mediaDetails = {}) => createListing(seller, await draft({ mediaIds, mediaDetails }));
+    const five = await photos(5);
+    await expect(publish(five.slice(0, 4))).rejects.toMatchObject({ fields: { mediaIds: expect.stringContaining("at least 5") } });
+    await expect(publish(five, { [five[4]!]: { view: "DAMAGE" } })).rejects.toMatchObject({ fields: { mediaIds: expect.stringContaining("damage") } });
+    // 360° frames do not count as photos of the item, and too few of them do not turn smoothly.
+    const spin = await photos(8, true);
+    const asSpin = Object.fromEntries(spin.map((id) => [id, { view: "SPIN" }]));
+    await expect(publish([...spin, ...five.slice(0, 4)], asSpin)).rejects.toMatchObject({ fields: { mediaIds: expect.stringContaining("You have 4") } });
+    await expect(publish([...five, ...spin.slice(0, 7)], asSpin)).rejects.toMatchObject({ fields: { mediaIds: expect.stringContaining("360°") } });
+    const { id, slug } = await publish([...spin, ...five], { ...asSpin, [five[0]!]: { view: "FRONT" }, [five[1]!]: { view: "DAMAGE", marks: [{ x: 0.25, y: 0.5, note: "Crack in the corner" }] } });
+    await moderateListing(admin, id, { decision: "APPROVED", reason: null });
+    const { media } = (await getListingPage(slug, buyer)).listing;
+    expect(media.map((m) => m.view)).toEqual(["FRONT", "DAMAGE", null, null, null, ...Array(8).fill("SPIN")]);
+    expect(media[1]!.marks).toEqual([{ x: 0.25, y: 0.5, note: "Crack in the corner" }]);
+    expect((await searchListings(searchSchema.parse({ q: "iphone" }))).items[0]!.media[0]!.url).toBe(media[0]!.url);
+  });
+
+  it("reviews a listing again when its damage marks change", async () => {
+    const mediaIds = await photos(5);
+    const input = await draft({ mediaIds, mediaDetails: { [mediaIds[4]!]: { view: "DAMAGE", marks: [{ x: 0.1, y: 0.1, note: "Scratch" }] } } });
+    const { id } = await createListing(seller, input);
+    await moderateListing(admin, id, { decision: "APPROVED", reason: null });
+    expect((await updateListing(seller, id, { ...input, price: 3_000_000 })).status).toBe("ACTIVE");
+    expect((await updateListing(seller, id, { ...input, mediaDetails: {} })).status).toBe("PENDING_REVIEW");
+  });
+
+  it("writes the brand name on every photo and leaves the rest alone", async () => {
+    const { url } = await uploadMedia(seller, await photo("png", 640));
+    const key = url.replace("/api/v1/media/files/", "");
+    const { data, info } = await sharp((await readLocal(key))!).raw().toBuffer({ resolveWithObject: true });
+    const differs = (x: number, y: number) => { const i = (y * info.width + x) * info.channels; return Math.abs(data[i]! - 0x44) + Math.abs(data[i + 1]! - 0xaa) + Math.abs(data[i + 2]! - 0x77) > 60; };
+    let [corner, elsewhere] = [0, 0];
+    for (let y = 0; y < info.height; y++) for (let x = 0; x < info.width; x++) if (differs(x, y)) { if (x > 480 && y > 560) corner++; else elsewhere++; }
+    expect(corner).toBeGreaterThan(300);
+    expect(elsewhere).toBe(0);
   });
 
   it("does not offer online payment without a payout account", async () => {

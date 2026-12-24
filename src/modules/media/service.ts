@@ -6,11 +6,13 @@ import { conflict, forbidden, invalid, notFound } from "@/lib/errors";
 import { logger } from "@/lib/logger";
 import { inspectBlob, remove, storageDriver, store } from "@/integrations/storage";
 import { assertCan, type Actor } from "@/modules/identity/domain";
+import { watermark } from "./watermark";
 import { MEDIA_LIMITS, sniff, VIDEO_TYPES, type VideoType } from "./domain";
 
 const select = { id: true, kind: true, url: true, width: true, height: true, contentType: true } as const;
 
-export async function uploadMedia(actor: Actor, file: File) {
+/** `spin` marks a frame of a 360° view, which is stored smaller because the viewer loads all frames. */
+export async function uploadMedia(actor: Actor, file: File, spin = false) {
   assertCan(actor, "seller:sell");
   if (file.size > MEDIA_LIMITS.videoBytes) throw invalid("This file is too large. Videos can be up to 50 MB.");
   const data = Buffer.from(await file.arrayBuffer());
@@ -23,8 +25,10 @@ export async function uploadMedia(actor: Actor, file: File) {
     try {
       // Re-encoding drops EXIF (including GPS position) and neutralises malformed files.
       out = await sharp(data, { limitInputPixels: 50_000_000, failOn: "error" })
-        .rotate().resize({ width: 1600, height: 1600, fit: "inside", withoutEnlargement: true }).webp({ quality: 82 }).toBuffer({ resolveWithObject: true });
-    } catch {
+        .rotate().resize({ width: spin ? 900 : 1600, height: spin ? 900 : 1600, fit: "inside", withoutEnlargement: true }).toBuffer({ resolveWithObject: true });
+      out = await sharp(out.data).composite([{ input: await watermark(out.info.width, out.info.height) }]).webp({ quality: spin ? 74 : 82 }).toBuffer({ resolveWithObject: true });
+    } catch (error) {
+      logger.warn("photo not processed", { error });
       throw invalid("This photo could not be read. Try saving it again or use another one.");
     }
     if (out.info.width < 200 || out.info.height < 200) throw invalid("Use a photo at least 200 pixels wide and tall.");
