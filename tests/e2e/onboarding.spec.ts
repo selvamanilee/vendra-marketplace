@@ -31,8 +31,23 @@ test("a new person signs up, confirms their address, starts selling and gets a l
 
   await page.goto("/seller/listings/new");
   const photo = await sharp({ create: { width: 2400, height: 1800, channels: 3, background: "#c96" } }).jpeg().toBuffer();
-  await page.getByLabel("Choose photos or a video").setInputFiles([{ name: "a.jpg", mimeType: "image/jpeg", buffer: photo }, { name: "b.jpg", mimeType: "image/jpeg", buffer: photo }]);
-  await expect(page.getByRole("img", { name: "Photo 2" })).toBeVisible();
+  await page.getByLabel("Choose photos or a video").setInputFiles(["a", "b", "c", "d"].map((n) => ({ name: `${n}.jpg`, mimeType: "image/jpeg", buffer: photo })));
+  await expect(page.getByRole("img", { name: "Photo 4", exact: true })).toBeVisible();
+  await expect(page.getByLabel("What photo 2 shows")).toHaveValue("BACK");
+  await said(page, "4 of 5 photos added");
+  await page.getByLabel("Choose photos or a video").setInputFiles({ name: "e.jpg", mimeType: "image/jpeg", buffer: photo });
+  await said(page, "5 photos added");
+
+  // Point at damage with the pointer, then adjust it from the keyboard.
+  await page.getByLabel("What photo 5 shows").selectOption("Damage");
+  await page.getByRole("img", { name: "Photo 5, enlarged" }).click({ position: { x: 60, y: 60 }, force: true });
+  await page.getByLabel("Damage 1", { exact: true }).fill("Dent near the base");
+  await page.getByRole("button", { name: /^Mark 1/ }).press("ArrowRight");
+
+  // Twelve pictures become the 360° view.
+  const turn = await Promise.all(Array.from({ length: 12 }, async (_, i) => ({ name: `${i}.jpg`, mimeType: "image/jpeg", buffer: await sharp({ create: { width: 640, height: 480, channels: 3, background: { r: 20 * i, g: 120, b: 90 } } }).jpeg().toBuffer() })));
+  await page.getByLabel("Pictures for the 360° view").setInputFiles(turn);
+  await expect(page.getByRole("slider", { name: "Turn your item" })).toBeVisible({ timeout: 20_000 });
   await page.getByLabel("Title").fill("Brass oil lamp from Kerala");
   await page.getByLabel("Category").selectOption({ label: "Decor and lighting" });
   await page.getByRole("radio", { name: /^Good/ }).check();
@@ -52,6 +67,21 @@ test("a new person signs up, confirms their address, starts selling and gets a l
   await page.getByRole("link", { name: /Brass oil lamp/ }).first().click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Brass oil lamp from Kerala");
   await said(page, "₹2,350");
+  await said(page, "Dent near the base");
+  await page.getByRole("button", { name: "Show on photo 6" }).click();
+  await expect(page.getByTitle("Dent near the base")).toBeVisible();
+  await page.getByRole("button", { name: "Show 360° view" }).click();
+  const slider = page.getByRole("slider", { name: /^Turn Brass/ });
+  await slider.press("ArrowRight");
+  await expect(slider).toHaveAttribute("aria-valuetext", "30 degrees");
+  await slider.press("Home");
+  await page.evaluate(() => window.scrollTo({ top: 0, behavior: "instant" }));
+  const box = (await page.getByRole("img", { name: /turned 0 degrees/ }).boundingBox())!;
+  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 3);
+  await page.mouse.down();
+  await page.mouse.move(box.x + box.width * 0.76, box.y + box.height / 3, { steps: 4 });
+  await page.mouse.up();
+  await expect(slider).toHaveAttribute("aria-valuetext", "90 degrees");
 });
 
 test("a forgotten password can be replaced, once", async ({ page }) => {

@@ -2,7 +2,7 @@ import { z } from "zod";
 import { findCity } from "@/config/locations";
 import { ItemCondition } from "@/generated/prisma/enums";
 import { MAX_PRICE_MINOR, MIN_PRICE_MINOR, toMinor } from "@/lib/money";
-import { MEDIA_LIMITS } from "@/modules/media/domain";
+import { mediaDetailSchema, MEDIA_LIMITS } from "@/modules/media/domain";
 
 export const priceSchema = z.coerce.number("Enter a price in rupees")
   .min(MIN_PRICE_MINOR / 100, "The lowest price is ₹1").max(MAX_PRICE_MINOR / 100, "The highest price is ₹2 crore")
@@ -21,7 +21,9 @@ export const listingSchema = z.object({
   attributes: z.record(z.string(), z.unknown()).default({}),
   allowDirect: z.boolean().default(true),
   allowOnline: z.boolean().default(false),
-  mediaIds: z.array(z.string()).max(MEDIA_LIMITS.imagesPerListing + MEDIA_LIMITS.videosPerListing).default([]),
+  mediaIds: z.array(z.string()).max(MEDIA_LIMITS.imagesPerListing + MEDIA_LIMITS.spinFrames + MEDIA_LIMITS.videosPerListing).default([]),
+  /** What each photo shows and where its damage is, by media id. */
+  mediaDetails: z.record(z.string(), mediaDetailSchema).default({}),
 }).refine((l) => l.allowDirect || l.allowOnline, { message: "Choose at least one way to be paid", path: ["allowDirect"] });
 
 export const createListingSchema = z.intersection(listingSchema, z.object({ submit: z.boolean().default(false) }));

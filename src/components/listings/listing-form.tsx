@@ -33,7 +33,7 @@ export function ListingForm({ categories, cities, actorId, direct, canPublish, c
   }
   return (
     <ApiForm<{ id: string; status: ListingStatus }> action={v ? `/listings/${v.id}` : "/listings"} method={v ? "PUT" : "POST"} onDone={done} className="max-w-3xl gap-9"
-      extra={(f) => ({ ...f, attributes: f.attributes ?? {}, mediaIds: media.map((m) => m.id), ...(!v && { submit: publish.current }) })}>
+      extra={(f) => ({ ...f, attributes: f.attributes ?? {}, mediaIds: media.map((m) => m.id), mediaDetails: Object.fromEntries(media.map((m) => [m.id, { view: m.view, marks: m.view === "DAMAGE" ? m.marks : [] }])), ...(!v && { submit: publish.current }) })}>
       <MediaUploader items={media} onChange={setMedia} actorId={actorId} direct={direct} />
       <section className="grid gap-5"><h2 className="text-xl">What are you selling?</h2>
         <Field name="title" label="Title" maxLength={100} defaultValue={v?.title} hint="Brand, model and the detail buyers search for." />

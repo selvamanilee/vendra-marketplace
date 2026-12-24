@@ -1,0 +1,3046 @@
+[
+ {
+  "parent": "phones",
+  "category": "smartphones",
+  "title": "Fairphone 3, 64 GB, dark translucent",
+  "rupees": 14500,
+  "attributes": {
+   "brand": "Other",
+   "storage": "64 GB"
+  },
+  "credit": {
+   "author": "Fairphone",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "source": "Wikimedia Commons",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Fairphone_3"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Fairphone_3_Front_view_no_shadow_%2848858896301%29.png/1280px-Fairphone_3_Front_view_no_shadow_%2848858896301%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_Front_view_no_shadow_(48858896301).png",
+    "width": 1100,
+    "height": 786
+   },
+   {
+    "view": "BACK",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Fairphone_3_Back_%2848858867936%29.png/1280px-Fairphone_3_Back_%2848858867936%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_Back_(48858867936).png",
+    "width": 1100,
+    "height": 786
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fairphone_3_side_view_%2848859060842%29.png/1280px-Fairphone_3_side_view_%2848859060842%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_side_view_(48859060842).png",
+    "width": 267,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Fairphone_3_Top_and_Bottom_%2848858866916%29.png/1280px-Fairphone_3_Top_and_Bottom_%2848858866916%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_Top_and_Bottom_(48858866916).png",
+    "width": 1100,
+    "height": 773
+   },
+   {
+    "view": null,
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fairphone_3_Angle_2_%2848858868441%29.png/1280px-Fairphone_3_Angle_2_%2848858868441%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_Angle_2_(48858868441).png",
+    "width": 1100,
+    "height": 786
+   },
+   {
+    "view": null,
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Fairphone_3_Angle_%2848858511188%29.png/1280px-Fairphone_3_Angle_%2848858511188%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_Angle_(48858511188).png",
+    "width": 1100,
+    "height": 773
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Fairphone_3_Modularity_%2848858510338%29.png/1280px-Fairphone_3_Modularity_%2848858510338%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fairphone_3_Modularity_(48858510338).png",
+    "width": 1100,
+    "height": 463
+   },
+   {
+    "view": "DAMAGE",
+    "marks": [
+     {
+      "x": 0.36,
+      "y": 0.32,
+      "note": "Example: cracked glass, shown on a different phone"
+     },
+     {
+      "x": 0.17,
+      "y": 0.22,
+      "note": "Example: long crack from the edge, on a different phone"
+     }
+    ],
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/MyPhone_my27_front_panel.jpg/1280px-MyPhone_my27_front_panel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:MyPhone_my27_front_panel.jpg",
+    "credit": {
+     "author": "JGBlue1509",
+     "licence": "CC BY 4.0",
+     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+     "source": "Wikimedia Commons",
+     "sourceUrl": "https://commons.wikimedia.org/"
+    },
+    "width": 495,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "phones",
+  "category": "phone-accessories",
+  "title": "Folding aluminium stand for phones and tablets",
+  "rupees": 650,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1b/1b52bfda.jpg",
+    "width": 1100,
+    "height": 784
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8609cb6.jpg",
+    "width": 1100,
+    "height": 1092
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_36.jpg",
+    "width": 777,
+    "height": 676
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_18.jpg",
+    "width": 777,
+    "height": 676
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4bde0fdb.jpg",
+    "width": 1100,
+    "height": 891
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/9f/9fbad550/9fbad550_69.jpg"
+  ]
+ },
+ {
+  "parent": "phones",
+  "category": "phone-accessories",
+  "title": "Pocket tablet stand, black",
+  "rupees": 450,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ed/ed731462.jpg",
+    "width": 1025,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/97ea3118.jpg",
+    "width": 1076,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c2/c221c182.jpg",
+    "width": 914,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b199c83e.jpg",
+    "width": 789,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7b7d95c8.jpg",
+    "width": 1100,
+    "height": 974
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/47/475f67a8/475f67a8_69.jpg"
+  ]
+ },
+ {
+  "parent": "phones",
+  "category": "phone-accessories",
+  "title": "Slim 10,000 mAh power bank with cable",
+  "rupees": 890,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58449b25.jpg",
+    "width": 558,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/72e632ad.jpg",
+    "width": 127,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa7cc2a8.jpg",
+    "width": 1100,
+    "height": 731
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6eded3dd.jpg",
+    "width": 1100,
+    "height": 823
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/9261c0f1.jpg",
+    "width": 1100,
+    "height": 823
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "electronics",
+  "category": "tvs",
+  "title": "32 inch HD smart TV with remote",
+  "rupees": 9800,
+  "attributes": {
+   "screen": 32
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8f87459e.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e4f43080.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a587428.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7a53b216.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f7fbdadc.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "electronics",
+  "category": "gaming",
+  "title": "Gaming headset with microphone, blue and black",
+  "rupees": 1450,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/8848ce0d.jpg",
+    "width": 1073,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0d1a1803.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1228b17.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/330c2901.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7a/7ae36c69.jpg",
+    "width": 1100,
+    "height": 792
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2283df2.jpg",
+    "width": 1100,
+    "height": 713
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "electronics",
+  "category": "gaming",
+  "title": "Mechanical gaming keyboard with RGB lighting",
+  "rupees": 3200,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/bad56c88.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/93b09564.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a7/a73ebc13.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f587cc77.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8a3fbe0b.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "electronics",
+  "category": "audio",
+  "title": "USB computer speakers, pair, black",
+  "rupees": 1100,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/68/686db037.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b05d2f97.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a8dd523.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b5/b55324b2.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/dedf5ee3.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "electronics",
+  "category": "audio",
+  "title": "Adjustable steel speaker stand, 1.2 to 2 metres",
+  "rupees": 1900,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/cef87bab.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_18.jpg",
+    "width": 786,
+    "height": 809
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_36.jpg",
+    "width": 786,
+    "height": 809
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_54.jpg",
+    "width": 786,
+    "height": 809
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c0/c00943f4.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8e/8e81f289.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/26/26e0466e/26e0466e_69.jpg"
+  ]
+ },
+ {
+  "parent": "electronics",
+  "category": "tvs",
+  "title": "Full motion TV wall mount, dual arm, 37 to 80 inches",
+  "rupees": 3400,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/633fef26.jpg",
+    "width": 1100,
+    "height": 531
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_18.jpg",
+    "width": 1100,
+    "height": 314
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_36.jpg",
+    "width": 1100,
+    "height": 314
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_54.jpg",
+    "width": 1100,
+    "height": 314
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e20ad5ab.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2eec376f.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/66/6660a209.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/60/605574d3/605574d3_69.jpg"
+  ]
+ },
+ {
+  "parent": "vehicles",
+  "category": "vehicle-parts",
+  "title": "Garage stool on wheels with tool tray, red",
+  "rupees": 2300,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a60f91d5.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_18.jpg",
+    "width": 825,
+    "height": 834
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_36.jpg",
+    "width": 825,
+    "height": 834
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_54.jpg",
+    "width": 825,
+    "height": 834
+   },
+   {
+    "view": "BOTTOM",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/048681ff.jpg",
+    "width": 1100,
+    "height": 1059
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e47ccadc.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8c106a10.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/e0/e0cd31ac/e0cd31ac_69.jpg"
+  ]
+ },
+ {
+  "parent": "vehicles",
+  "category": "vehicle-parts",
+  "title": "Mechanic's rolling seat with tool tray, black",
+  "rupees": 2600,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bd/bd1bdecc.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_18.jpg",
+    "width": 1093,
+    "height": 924
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_36.jpg",
+    "width": 1093,
+    "height": 924
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_54.jpg",
+    "width": 1093,
+    "height": 924
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d9/d9c4de74.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a205ab9f.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/47a93391.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/83/838daaea/838daaea_69.jpg"
+  ]
+ },
+ {
+  "parent": "vehicles",
+  "category": "vehicle-parts",
+  "title": "Three-shelf steel garage trolley, red",
+  "rupees": 5400,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/14/1490e863.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_18.jpg",
+    "width": 893,
+    "height": 926
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_36.jpg",
+    "width": 893,
+    "height": 926
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_54.jpg",
+    "width": 893,
+    "height": 926
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/93220cc3.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4d5d678.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1fccd370.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/3b/3ba0700b/3ba0700b_69.jpg"
+  ]
+ },
+ {
+  "parent": "home",
+  "category": "furniture",
+  "title": "Grey oak office desk with drawers and sockets",
+  "rupees": 14500,
+  "attributes": {
+   "material": "Solid wood"
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/47856930.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_18.jpg",
+    "width": 1100,
+    "height": 877
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_36.jpg",
+    "width": 1100,
+    "height": 877
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_54.jpg",
+    "width": 1100,
+    "height": 877
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bf/bf7c92d6.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a57d253c.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/be4a6ce1.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/2e/2ea0d1b8/2ea0d1b8_69.jpg"
+  ]
+ },
+ {
+  "parent": "home",
+  "category": "furniture",
+  "title": "Upholstered bar stool with low back, blue",
+  "rupees": 4200,
+  "attributes": {
+   "material": "Fabric"
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/38/386369f5.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_18.jpg",
+    "width": 623,
+    "height": 979
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ae/ae007e50.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cd77ea0b.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5f/5f9b1db8.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a62d4cce.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/73/73292463/73292463_69.jpg"
+  ]
+ },
+ {
+  "parent": "home",
+  "category": "appliances",
+  "title": "20 inch high velocity floor fan",
+  "rupees": 3800,
+  "attributes": {
+   "brand": "AmazonCommercial"
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b89afbc0.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_18.jpg",
+    "width": 840,
+    "height": 696
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_36.jpg",
+    "width": 840,
+    "height": 696
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_54.jpg",
+    "width": 840,
+    "height": 696
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5576ff0.jpg",
+    "width": 1100,
+    "height": 825
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ef/ef4aaffe/ef4aaffe_69.jpg"
+  ]
+ },
+ {
+  "parent": "home",
+  "category": "appliances",
+  "title": "Portable air conditioner with remote, 10,000 BTU",
+  "rupees": 21500,
+  "attributes": {
+   "brand": "AmazonBasics"
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a2298b5.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_18.jpg",
+    "width": 580,
+    "height": 922
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c818aa64.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_54.jpg",
+    "width": 580,
+    "height": 922
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc6b1895.jpg",
+    "width": 1100,
+    "height": 733
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/5558234b.jpg",
+    "width": 1100,
+    "height": 699
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/75/750e2f17.jpg",
+    "width": 1100,
+    "height": 733
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/76/766e0b58/766e0b58_69.jpg"
+  ]
+ },
+ {
+  "parent": "home",
+  "category": "garden",
+  "title": "Patterned stoneware planter, dark green",
+  "rupees": 1600,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8a995f95.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_18.jpg",
+    "width": 761,
+    "height": 807
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_36.jpg",
+    "width": 761,
+    "height": 807
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_54.jpg",
+    "width": 761,
+    "height": 807
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5dae5685.jpg",
+    "width": 1100,
+    "height": 976
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/248a683a.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/44/4465090a/4465090a_69.jpg"
+  ]
+ },
+ {
+  "parent": "home",
+  "category": "kitchen",
+  "title": "Hard-anodised frying pans, set of two",
+  "rupees": 2400,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/52/52d010aa.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "BOTTOM",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/82/8206ef3f.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_00.jpg",
+    "width": 887,
+    "height": 217
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_18.jpg",
+    "width": 887,
+    "height": 217
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/88/88138f20.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/26/26cf0885.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/af/af4832ff/af4832ff_69.jpg"
+  ]
+ },
+ {
+  "parent": "fashion",
+  "category": "bags",
+  "title": "Laptop shoulder bag, 11.6 inch, black",
+  "rupees": 850,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25d11ad1.jpg",
+    "width": 1100,
+    "height": 1066
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/724fdfcb.jpg",
+    "width": 412,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c3/c35da7a6.jpg",
+    "width": 1100,
+    "height": 1079
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_54.jpg",
+    "width": 971,
+    "height": 844
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4dbb7019.jpg",
+    "width": 1100,
+    "height": 822
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fb/fb2e9afb.jpg",
+    "width": 1100,
+    "height": 1036
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5ac3183f.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/db/db4cc029/db4cc029_69.jpg"
+  ]
+ },
+ {
+  "parent": "fashion",
+  "category": "bags",
+  "title": "Classic school and travel backpack, blue",
+  "rupees": 900,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7f4514c7.jpg",
+    "width": 747,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16e24092.jpg",
+    "width": 739,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f34c7d56.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/81bc8269.jpg",
+    "width": 706,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3d98b6e7.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "fashion",
+  "category": "bags",
+  "title": "Hard shell suitcase, 68 cm, red",
+  "rupees": 3900,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d0/d06badbb.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/51/518972cc.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "BOTTOM",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1e/1e35b7df.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/58/58bf083d.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57c922d3.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "fashion",
+  "category": "shoes",
+  "title": "Men's black formal lace-up shoes",
+  "rupees": 1300,
+  "attributes": {
+   "size": 9
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/74/743521ac.jpg",
+    "width": 1100,
+    "height": 506
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a5ec5c8.jpg",
+    "width": 1100,
+    "height": 450
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28d69f58.jpg",
+    "width": 1100,
+    "height": 367
+   },
+   {
+    "view": "BOTTOM",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d9/d9093e0f.jpg",
+    "width": 1100,
+    "height": 381
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b66317c5.jpg",
+    "width": 1100,
+    "height": 861
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8cd2ae6.jpg",
+    "width": 1100,
+    "height": 515
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "fashion",
+  "category": "shoes",
+  "title": "Men's running shoes, navy",
+  "rupees": 1500,
+  "attributes": {
+   "size": 10
+  },
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/00/000f953e.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/0875fa36.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/ddc7e96a.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fde2fead.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/02/02161430.jpg",
+    "width": 1100,
+    "height": 422
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3d/3d9f175f.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "fashion",
+  "category": "jewellery",
+  "title": "Round stoneware jewellery box with lid",
+  "rupees": 750,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0d6262d2.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_18.jpg",
+    "width": 811,
+    "height": 768
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_36.jpg",
+    "width": 811,
+    "height": 768
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_54.jpg",
+    "width": 811,
+    "height": 768
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/634e36ee.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cfcf400b.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/a1/a148dea8/a148dea8_69.jpg"
+  ]
+ },
+ {
+  "parent": "hobbies",
+  "category": "instruments",
+  "title": "Mechanical metronome, teak finish",
+  "rupees": 2100,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4f/4f251e93.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e92dab17.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9f/9f266eb4.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4b4df6df.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2e9e1b5.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "hobbies",
+  "category": "instruments",
+  "title": "Mechanical metronome, red",
+  "rupees": 1900,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f474e3d6.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a095802.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/eb/ebe8a547.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f82da351.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2f/2f945b3e.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "hobbies",
+  "category": "instruments",
+  "title": "Padded acoustic guitar bag, black",
+  "rupees": 1700,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57569f4b.jpg",
+    "width": 459,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/06/06a8d19f.jpg",
+    "width": 456,
+    "height": 1100
+   },
+   {
+    "view": "BOTTOM",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/46789fc2.jpg",
+    "width": 1100,
+    "height": 642
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9c3849a.jpg",
+    "width": 654,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/76/76552348.jpg",
+    "width": 1100,
+    "height": 858
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2d9dbd6a.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "hobbies",
+  "category": "instruments",
+  "title": "Tablet holder for a music or microphone stand",
+  "rupees": 1200,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d5/d5f6ecd5.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6d/6de21375.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_18.jpg",
+    "width": 1083,
+    "height": 487
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_36.jpg",
+    "width": 1083,
+    "height": 487
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_54.jpg",
+    "width": 1083,
+    "height": 487
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/614027ed/614027ed_69.jpg"
+  ]
+ },
+ {
+  "parent": "hobbies",
+  "category": "art",
+  "title": "Sketching pencil and charcoal kit, 17 pieces",
+  "rupees": 600,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e2/e2939849.jpg",
+    "width": 941,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/31/312eb3b7.jpg",
+    "width": 1100,
+    "height": 827
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/33/3319627c.jpg",
+    "width": 1100,
+    "height": 1086
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/49cef097.jpg",
+    "width": 1100,
+    "height": 902
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c4/c4db8719.jpg",
+    "width": 1100,
+    "height": 1059
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "sports",
+  "category": "gym",
+  "title": "Adjustable dumbbell set in a case, 17 kg",
+  "rupees": 3600,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/09e53844.jpg",
+    "width": 1100,
+    "height": 855
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d8/d87bcbbf.jpg",
+    "width": 1010,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c4b83b9.jpg",
+    "width": 910,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a1/a19ebbe7.jpg",
+    "width": 1080,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/18/1890ed69.jpg",
+    "width": 1100,
+    "height": 749
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_18.jpg",
+    "width": 1019,
+    "height": 495
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/ba/baf40918/baf40918_69.jpg"
+  ]
+ },
+ {
+  "parent": "sports",
+  "category": "gym",
+  "title": "Flat weight bench, black",
+  "rupees": 3300,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc187259.jpg",
+    "width": 1100,
+    "height": 1044
+   },
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a9/a9e06fa5.jpg",
+    "width": 1100,
+    "height": 568
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_36.jpg",
+    "width": 1087,
+    "height": 641
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/51/513488d6.jpg",
+    "width": 935,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/2109d8b3.jpg",
+    "width": 981,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb8ffe6b.jpg",
+    "width": 1100,
+    "height": 791
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/61/617c7eb8/617c7eb8_69.jpg"
+  ]
+ },
+ {
+  "parent": "sports",
+  "category": "gym",
+  "title": "Rubber hex dumbbell, 16 kg",
+  "rupees": 2200,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/61/618891ce.jpg",
+    "width": 1100,
+    "height": 401
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/46/46f50147.jpg",
+    "width": 1100,
+    "height": 422
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8a/8a6461ff.jpg",
+    "width": 508,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e929941a.jpg",
+    "width": 1100,
+    "height": 959
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_18.jpg",
+    "width": 1071,
+    "height": 520
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/8a/8a217aee/8a217aee_69.jpg"
+  ]
+ },
+ {
+  "parent": "sports",
+  "category": "gym",
+  "title": "Three pairs of dumbbells with rack",
+  "rupees": 4900,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/95/9535a357.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a8e23900.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_36.jpg",
+    "width": 867,
+    "height": 884
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/931ae930.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4d/4dd64282.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4527b9b.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/72/724bae4e/724bae4e_69.jpg"
+  ]
+ },
+ {
+  "parent": "sports",
+  "category": "gym",
+  "title": "Thick exercise mat with carrying strap, grey",
+  "rupees": 800,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8b2561a7.jpg",
+    "width": 1100,
+    "height": 737
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b73816bb.jpg",
+    "width": 1100,
+    "height": 373
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6d/6d328235.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80e5fa73.jpg",
+    "width": 1100,
+    "height": 526
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/55/557b0ef4.jpg",
+    "width": 1100,
+    "height": 739
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/151bc7d4/151bc7d4_69.jpg"
+  ]
+ },
+ {
+  "parent": "sports",
+  "category": "outdoor",
+  "title": "Pop-up canopy with wheeled bag, 2.7 metres, red",
+  "rupees": 6200,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9c/9c6052b7.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_18.jpg",
+    "width": 1083,
+    "height": 930
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_36.jpg",
+    "width": 1083,
+    "height": 930
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ba/baffabf0.jpg",
+    "width": 1100,
+    "height": 547
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c60829bd.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/af/af6ca130.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/c3/c319097a/c319097a_69.jpg"
+  ]
+ },
+ {
+  "parent": "kids",
+  "category": "kids-furniture",
+  "title": "Child's recliner chair, red and black",
+  "rupees": 5800,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9e08748d.jpg",
+    "width": 789,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_18.jpg",
+    "width": 930,
+    "height": 888
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/23f21fa1.jpg",
+    "width": 985,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_54.jpg",
+    "width": 930,
+    "height": 888
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6a/6a15b285.jpg",
+    "width": 1098,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/75/7504f77e.jpg",
+    "width": 1100,
+    "height": 819
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/fc/fc0fdcca/fc0fdcca_69.jpg"
+  ]
+ },
+ {
+  "parent": "kids",
+  "category": "kids-furniture",
+  "title": "Child's folding moon chair, blue",
+  "rupees": 1400,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/25/25f1edfa.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_18.jpg",
+    "width": 841,
+    "height": 856
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c3/c3edf88e.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_54.jpg",
+    "width": 841,
+    "height": 856
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ef/ef4ed0a8.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/36/368bce0b.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9d/9d564071.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/15/15579d58/15579d58_69.jpg"
+  ]
+ },
+ {
+  "parent": "kids",
+  "category": "kids-furniture",
+  "title": "Toy storage and bookcase, dark brown",
+  "rupees": 4100,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6b/6bf71a3a.jpg",
+    "width": 1100,
+    "height": 892
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_18.jpg",
+    "width": 1075,
+    "height": 939
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_36.jpg",
+    "width": 1075,
+    "height": 939
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_54.jpg",
+    "width": 1075,
+    "height": 939
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/50aba5a7.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "TOP",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f1cd3da7.jpg",
+    "width": 1100,
+    "height": 874
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/85/8506d5f0/8506d5f0_69.jpg"
+  ]
+ },
+ {
+  "parent": "kids",
+  "category": "kids-furniture",
+  "title": "Elephant chairs for children, pink, set of two",
+  "rupees": 1800,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/77/774a2155.jpg",
+    "width": 906,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/205ec3e8.jpg",
+    "width": 727,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a344623.jpg",
+    "width": 804,
+    "height": 1100
+   },
+   {
+    "view": "RIGHT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_54.jpg",
+    "width": 717,
+    "height": 915
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c86263c7.jpg",
+    "width": 804,
+    "height": 1100
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/66/6689e586/6689e586_69.jpg"
+  ]
+ },
+ {
+  "parent": "kids",
+  "category": "toys",
+  "title": "Soft rag doll in a red dress, 50 cm",
+  "rupees": 550,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2b/2b52d42c.jpg",
+    "width": 382,
+    "height": 1100
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/09/091f071d.jpg",
+    "width": 308,
+    "height": 1100
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f175b872.jpg",
+    "width": 645,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9e/9edb0231.jpg",
+    "width": 935,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/63d1e76b.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "phones",
+  "category": "phone-accessories",
+  "title": "Lightning to USB charging cable, 0.9 metre, black",
+  "rupees": 350,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d6/d6305846.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f1db02a5.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0a289d5f.jpg",
+    "width": 1100,
+    "height": 1031
+   },
+   {
+    "view": "LEFT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_18.jpg",
+    "width": 646,
+    "height": 441
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_36.jpg",
+    "width": 646,
+    "height": 441
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/db/db6e034b.jpg",
+    "width": 1100,
+    "height": 1002
+   }
+  ],
+  "spin": [
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_00.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_03.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_06.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_09.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_12.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_15.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_18.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_21.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_24.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_27.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_30.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_33.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_36.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_39.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_42.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_45.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_48.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_51.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_54.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_57.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_60.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_63.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_66.jpg",
+   "https://amazon-berkeley-objects.s3.amazonaws.com/spins/original/d1/d1d85324/d1d85324_69.jpg"
+  ]
+ },
+ {
+  "parent": "vehicles",
+  "category": "vehicle-parts",
+  "title": "Digital tyre inflator with light, 12 volt",
+  "rupees": 1500,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e8/e82f25c1.jpg",
+    "width": 1100,
+    "height": 811
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ca/ca727657.jpg",
+    "width": 1100,
+    "height": 1031
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b1/b16de641.jpg",
+    "width": 1082,
+    "height": 1100
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fa/fa0312c6.jpg",
+    "width": 1100,
+    "height": 802
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5b/5b9e66de.jpg",
+    "width": 1100,
+    "height": 903
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "vehicles",
+  "category": "vehicle-parts",
+  "title": "Motorcycle tail bag with straps, black",
+  "rupees": 1350,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84facd2f.jpg",
+    "width": 1100,
+    "height": 961
+   },
+   {
+    "view": "BACK",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/83/839c4085.jpg",
+    "width": 1100,
+    "height": 965
+   },
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/be/be3858e4.jpg",
+    "width": 1100,
+    "height": 895
+   },
+   {
+    "view": "BOTTOM",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8febbce4.jpg",
+    "width": 728,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c68206d1.jpg",
+    "width": 1100,
+    "height": 1100
+   }
+  ],
+  "spin": []
+ },
+ {
+  "parent": "vehicles",
+  "category": "vehicle-parts",
+  "title": "Steering wheel cover and seat belt pads, grey",
+  "rupees": 700,
+  "attributes": {},
+  "credit": {
+   "author": "Amazon.com",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "source": "Amazon Berkeley Objects",
+   "sourceUrl": "https://amazon-berkeley-objects.s3.amazonaws.com/index.html"
+  },
+  "photos": [
+   {
+    "view": "FRONT",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/63/634f8462.jpg",
+    "width": 1100,
+    "height": 1100
+   },
+   {
+    "view": null,
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d26d19ad.jpg",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/21/21e5c89d.jpg",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/48/482fd8a9.jpg",
+    "width": 1000,
+    "height": 1000
+   },
+   {
+    "view": "DETAIL",
+    "src": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c1374b9.jpg",
+    "width": 1000,
+    "height": 1000
+   }
+  ],
+  "spin": []
+ }
+]

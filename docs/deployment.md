@@ -20,7 +20,7 @@
 
 For a trial site without email, set `DEPLOY_WITHOUT_EMAIL=1`. New members then cannot confirm their address, so they can look around but not buy or sell. Remove it once Resend is set up.
 
-To show sample listings, set `SAMPLE_LISTINGS=add` and deploy. Every sample says so in its picture and description, and belongs to a "Sample seller". **Before real people use the site**, set it to `remove` and deploy again, then delete the setting.
+To show sample listings, set `SAMPLE_LISTINGS=add` and deploy. Every sample is marked "Sample" and says so in its description, and belongs to a "Sample seller". **Before real people use the site**, set it to `remove` and deploy again, then delete the setting.
 
 Trial sign-ins come from `TRIAL_ACCOUNTS` (format in `prisma/trial-accounts.ts`). Suspend them in Administration, People, before real people use the site.
 

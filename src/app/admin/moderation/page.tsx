@@ -12,6 +12,7 @@ import { formatMoney } from "@/lib/money";
 import { pageSchema } from "@/lib/pagination";
 import { requirePage } from "@/lib/session";
 import { listForModeration } from "@/modules/listings/service";
+import { parseMarks } from "@/modules/media/domain";
 export const metadata: Metadata = { title: "Listings" };
 const flag = (f: string) => f.startsWith("keyword:") ? `Contains “${f.slice(8)}”` : f === "contact-details" ? "Contains contact details" : humanize(f);
 export default async function Page({ searchParams }: { searchParams: SearchParams }) {
@@ -27,6 +28,7 @@ export default async function Page({ searchParams }: { searchParams: SearchParam
         <li key={l.id} className="rounded-xl border border-line bg-surface p-5">
           <div className="flex flex-wrap items-start justify-between gap-3"><div><h2 className="text-lg"><Link href={`/l/${l.slug}`} className="hover:underline">{l.title}</Link></h2><p className="text-muted">{formatMoney(l.priceMinor, l.currency)}, {CONDITION_LABELS[l.condition]}, {l.category.name}, {l.city}</p></div><Status value={l.status} /></div>
           {l.media.length > 0 && <div className="mt-4 flex gap-2 overflow-x-auto">{l.media.map((m) => m.kind === "IMAGE" ? <span key={m.id} className="relative size-28 shrink-0 overflow-hidden rounded-lg bg-sunken"><Photo src={m.url} alt={`Photo of ${l.title}`} sizes="112px" /></span> : <video key={m.id} src={m.url} controls preload="metadata" className="h-28 rounded-lg" aria-label={`Video of ${l.title}`} />)}</div>}
+          {l.media.some((m) => parseMarks(m.marks).length) && <p className="mt-3">Damage marked: {l.media.flatMap((m) => parseMarks(m.marks).map((k) => k.note)).join("; ")}</p>}
           {l.moderationFlags.length > 0 && <div className="mt-3 flex flex-wrap gap-2">{l.moderationFlags.map((f) => <Badge key={f} tone="danger">{flag(f)}</Badge>)}</div>}
           <p className="mt-3 line-clamp-4 break-words whitespace-pre-line">{l.description}</p>
           <p className="mt-3 text-[0.95rem] text-muted">By {l.seller.sellerProfile?.displayName ?? l.seller.name}, joined {formatDate(l.seller.createdAt)}.{l.submittedAt && ` Submitted ${timeAgo(l.submittedAt)}.`}{l.moderation[0]?.reason && ` Last decision: ${l.moderation[0].reason}`}</p>

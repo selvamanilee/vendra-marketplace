@@ -26,6 +26,7 @@ export const CATEGORIES: Cat[] = [
     { slug: "motorcycles", name: "Motorcycles", attributes: [number("year", "Year", undefined, true), number("km", "Distance driven", "km", true)] },
     { slug: "scooters", name: "Scooters", attributes: [number("year", "Year", undefined, true), number("km", "Distance driven", "km", true), select("fuel", "Fuel", ["Petrol", "Electric"], true)] },
     { slug: "bicycles", name: "Bicycles", attributes: [select("frame", "Frame size", ["Kids", "Small", "Medium", "Large", "Extra large"])] },
+    { slug: "vehicle-parts", name: "Parts and garage tools" },
   ] },
   { slug: "home", name: "Home and furniture", icon: "sofa", description: "Furniture, appliances and decor", children: [
     { slug: "furniture", name: "Furniture", attributes: [select("material", "Material", ["Solid wood", "Engineered wood", "Metal", "Fabric", "Leather", "Cane", "Other"])] },
@@ -39,7 +40,7 @@ export const CATEGORIES: Cat[] = [
     { slug: "instruments", name: "Musical instruments" }, { slug: "collectibles", name: "Collectibles" }, { slug: "art", name: "Art supplies" },
   ] },
   { slug: "sports", name: "Sports and fitness", icon: "dumbbell", children: [{ slug: "gym", name: "Gym equipment" }, { slug: "cricket", name: "Cricket" }, { slug: "outdoor", name: "Camping and outdoor" }, { slug: "other-sports", name: "Other sports" }] },
-  { slug: "kids", name: "Baby and kids", icon: "baby", children: [{ slug: "prams", name: "Prams and car seats" }, { slug: "toys", name: "Toys" }, { slug: "kids-clothing", name: "Kids clothing" }] },
+  { slug: "kids", name: "Baby and kids", icon: "baby", children: [{ slug: "prams", name: "Prams and car seats" }, { slug: "toys", name: "Toys" }, { slug: "kids-clothing", name: "Kids clothing" }, { slug: "kids-furniture", name: "Kids furniture" }] },
 ];
 
 const policy = (type: PolicyType, title: string, file: string, requiresConsent = false) => ({ type, title, requiresConsent, body: readFileSync(new URL(`./policies/${file}.md`, import.meta.url), "utf8") });
